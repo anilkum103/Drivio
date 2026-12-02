@@ -113,6 +113,63 @@
   right: max(var(--site-gutter), calc((100% - var(--site-content-width)) / 2));
 }
 
+/* Shared header finish: a soft entrance and a clear WhatsApp contact action. */
+#homepage-content header:has(.site-header-layout) {
+  z-index: 1000;
+  border-bottom: 1px solid #dce4dc;
+  box-shadow: 0 5px 24px #2035280a;
+  animation: drivio-header-enter .7s cubic-bezier(.22, 1, .36, 1) both;
+}
+#homepage-content .site-header-layout > :is(.site-header-logo, .site-header-menu, .cV3TuW_headerButtons, .cV3TuW_mobileTop) {
+  animation: drivio-header-content .7s cubic-bezier(.22, 1, .36, 1) both;
+}
+#homepage-content .site-header-layout > .site-header-logo { animation-delay: .04s; }
+#homepage-content .site-header-layout > .site-header-menu { animation-delay: .1s; }
+#homepage-content .site-header-layout > .cV3TuW_headerButtons,
+#homepage-content .site-header-layout > .cV3TuW_mobileTop { animation-delay: .16s; }
+#homepage-content .site-header-menu > a,
+#homepage-content .site-header-menu > .site-solutions > summary { transition: color .2s ease; }
+#homepage-content .site-header-menu > a:hover,
+#homepage-content .site-header-menu > .site-solutions > summary:hover { color: #568363; }
+#homepage-content a.site-contact-button {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 15px !important;
+  border: 1px solid #c5dfc7 !important;
+  border-radius: 999px !important;
+  background: #e9f5e9 !important;
+  box-shadow: 0 2px 8px #315b3512;
+  color: #315b39 !important;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+#homepage-content a.site-contact-button:hover {
+  transform: translateY(-2px);
+  background: #d8efd9 !important;
+  box-shadow: 0 5px 14px #315b3524;
+}
+#homepage-content a.site-contact-button:focus-visible { outline: 2px solid #4d8058; outline-offset: 3px; }
+#homepage-content .site-whatsapp-icon { width: 18px; height: 18px; flex: none; color: #32834a; }
+#homepage-content .site-header-layout > .cV3TuW_mobileTop .site-contact-button { height: 38px; padding-inline: 11px !important; }
+@keyframes drivio-header-enter { from { opacity: 0; } to { opacity: 1; } }
+@keyframes drivio-header-content { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 400px) {
+  #homepage-content .site-header-layout > .cV3TuW_mobileTop .site-contact-button { gap: 6px; padding-inline: 8px !important; font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #homepage-content header:has(.site-header-layout),
+  #homepage-content .site-header-layout > :is(.site-header-logo, .site-header-menu, .cV3TuW_headerButtons, .cV3TuW_mobileTop) { animation: none; }
+  #homepage-content .site-header-menu > a,
+  #homepage-content .site-header-menu > .site-solutions > summary,
+  #homepage-content a.site-contact-button { transition: none; }
+}
+
 /* About closing invitation: shared typography on the reference grid layout. */
 #homepage-content main .about-cta {
   --cta-cell: 80px;
