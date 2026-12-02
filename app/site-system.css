@@ -127,10 +127,21 @@
 #homepage-content .site-header-layout > .site-header-menu { animation-delay: .1s; }
 #homepage-content .site-header-layout > .cV3TuW_headerButtons,
 #homepage-content .site-header-layout > .cV3TuW_mobileTop { animation-delay: .16s; }
+#homepage-content .drivio-wordmark { display: inline-flex; align-items: center; gap: 10px; color: #17291e; }
+#homepage-content .drivio-logo-mark { display: block; width: 36px; height: 36px; flex: none; border-radius: 11px; }
+#homepage-content .site-header-menu { align-items: center; column-gap: clamp(22px, 2.7vw, 38px) !important; }
 #homepage-content .site-header-menu > a,
-#homepage-content .site-header-menu > .site-solutions > summary { transition: color .2s ease; }
+#homepage-content .site-header-menu > .site-solutions > summary { color: #253c2c !important; font-size: 14px; font-weight: 560; transition: color .2s ease; }
+#homepage-content .site-header-menu > a { color: #253c2c !important; font-size: 14px; font-weight: 560; text-decoration: none; transition: color .2s ease; }
 #homepage-content .site-header-menu > a:hover,
-#homepage-content .site-header-menu > .site-solutions > summary:hover { color: #568363; }
+#homepage-content .site-header-menu > .site-solutions > summary:hover,
+#homepage-content .site-header-menu > a:hover { color: #4e8059 !important; }
+#homepage-content .site-header-menu > .site-solutions > summary { cursor: pointer; }
+#homepage-content .site-header-menu > .site-solutions > summary::after { border-color: #58715e !important; }
+#homepage-content .site-header-layout > .cV3TuW_mobileTop { align-items: center; justify-content: space-between; }
+#homepage-content .site-header-layout .cV3TuW_mobileTopRight { display: flex; align-items: center; gap: 14px; }
+#homepage-content .site-header-layout .cV3TuW_menuButton { border: 1px solid #d2e0d3; border-radius: 50%; background: #f0f6ef; color: #34583d; }
+#homepage-content .site-header-layout .wBGbpa_wrap { --color: #34583d; }
 #homepage-content a.site-contact-button {
   display: inline-flex;
   min-width: 0;
@@ -155,7 +166,8 @@
   box-shadow: 0 5px 14px #315b3524;
 }
 #homepage-content a.site-contact-button:focus-visible { outline: 2px solid #4d8058; outline-offset: 3px; }
-#homepage-content .site-whatsapp-icon { width: 18px; height: 18px; flex: none; color: #32834a; }
+#homepage-content a.site-contact-button .site-whatsapp-icon { display: block !important; visibility: visible !important; width: 20px !important; height: 20px !important; flex: 0 0 20px; overflow: visible; color: #238344 !important; opacity: 1 !important; }
+#homepage-content a.site-contact-button > span { display: inline-block; white-space: nowrap; }
 #homepage-content .site-header-layout > .cV3TuW_mobileTop .site-contact-button { height: 38px; padding-inline: 11px !important; }
 @keyframes drivio-header-enter { from { opacity: 0; } to { opacity: 1; } }
 @keyframes drivio-header-content { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
