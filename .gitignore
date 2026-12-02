@@ -12,6 +12,8 @@
 
 # testing
 /coverage
+/reference/*.png
+/reference/test-results.json
 
 # next.js
 /.next/

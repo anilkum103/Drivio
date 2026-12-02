@@ -1,0 +1,47 @@
+{
+  "html": "<div class=\"bpost_more_component\"><div class=\"bpost_more_top\"><h1 class=\"bpost_more_title heading-style-h2\">Our <span class=\"text-color-green-light\">Insights</span></h1><div class=\"swiper_pagination\" style=\"display: none;\"><div class=\"swiper-button custom-prev\" tabindex=\"0\" role=\"button\" aria-label=\"Previous slide\" aria-controls=\"swiper-wrapper-b97b421a2895190f\" aria-disabled=\"false\"><div class=\"swiper_btn_svg w-embed\"><svg width=\" 100%\" height=\" 100%\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_5190_2690)\">\n<path d=\"M12.5 5L7.5 10L12.5 15\" stroke=\"currentColor\" stroke-width=\"1.875\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_5190_2690\">\n<rect width=\"20\" height=\"20\" fill=\"currentColor\"></rect>\n</clipPath>\n</defs>\n</svg></div></div><div class=\"swiper-button custom-next\" tabindex=\"0\" role=\"button\" aria-label=\"Next slide\" aria-controls=\"swiper-wrapper-b97b421a2895190f\" aria-disabled=\"false\"><div class=\"swiper_btn_svg w-embed\"><svg width=\" 100%\" height=\" 100%\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_5190_2695)\">\n<path d=\"M7.5 5L12.5 10L7.5 15\" stroke=\"currentColor\" stroke-width=\"1.875\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n</g>\n<defs>\n<clipPath id=\"clip0_5190_2695\">\n<rect width=\"20\" height=\"20\" fill=\"currentColor\"></rect>\n</clipPath>\n</defs>\n</svg></div></div></div></div><div class=\"bpost_more_bottom\"><div class=\"blog_swipper_wrapper\"><div class=\"hide-css w-embed\"><style>\n.blog_card_swiper:hover .blog_card_img {\n  transform: scale(1.07);\n}\n\n\n.swiper {overflow:visible !important;}\n\n</style>\n\n<!-- Swiper CSS -->\n<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css\">\n\n<style>\n@media (min-width: 992px) {\n  .swiper.is-blog.is-grid { overflow: visible; }\n  .swiper.is-blog.is-grid .swiper-wrapper {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 24px;\n    transform: none !important;\n  }\n  .swiper.is-blog.is-grid .swiper-slide {\n    width: auto !important;\n    margin-right: 0 !important;\n  }\n}\n</style></div><div class=\"swiper is-blog w-dyn-list is-grid\"><div role=\"list\" class=\"swiper-wrapper is-blog w-dyn-items\" id=\"swiper-wrapper-b97b421a2895190f\" aria-live=\"polite\" style=\"\"><div role=\"listitem\" class=\"swiper-slide _w-dyn-item blog-item w-dyn-item\"><div class=\"blog_card_swiper\"><div class=\"blog_card_img_wrap\"><img src=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process.webp\" loading=\"lazy\" alt=\"\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process-p-500.webp 500w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process-p-800.webp 800w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process-p-1080.webp 1080w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process.webp 1412w\" class=\"blog_card_img\"></div><div class=\"blog_card_content\"><div class=\"blog_card_top\"><div class=\"w-dyn-list\"><div role=\"list\" class=\"blog_category_list is-swiper w-dyn-items\"><div role=\"listitem\" class=\"blog_category_item w-dyn-item\"><a href=\"/category/web-design\" class=\"blog_card_tag is-small w-inline-block\"><div>Web Design</div></a></div><div role=\"listitem\" class=\"blog_category_item w-dyn-item\"><a href=\"/category/revamp\" class=\"blog_card_tag is-small w-inline-block\"><div>Revamp</div></a></div></div></div><div class=\"blog_card_title_wrap\"><h3 class=\"blog_card_title\">The Step-by-Step Website Redesign Process B2B Teams Use to Increase Conversions (Without Killing SEO and Pipeline) </h3></div></div></div><a href=\"/blog/website-redesign-process\" class=\"blog_card_link w-inline-block\"></a></div></div><div role=\"listitem\" class=\"swiper-slide _w-dyn-item blog-item w-dyn-item\"><div class=\"blog_card_swiper\"><div class=\"blog_card_img_wrap\"><img src=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling.webp\" loading=\"lazy\" alt=\"\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling-p-500.webp 500w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling-p-800.webp 800w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling-p-1080.webp 1080w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling.webp 1412w\" class=\"blog_card_img\"></div><div class=\"blog_card_content\"><div class=\"blog_card_top\"><div class=\"w-dyn-list\"><div role=\"list\" class=\"blog_category_list is-swiper w-dyn-items\"><div role=\"listitem\" class=\"blog_category_item w-dyn-item\"><a href=\"/category/b2b-branding\" class=\"blog_card_tag is-small w-inline-block\"><div>B2B Branding</div></a></div></div></div><div class=\"blog_card_title_wrap\"><h3 class=\"blog_card_title\">How to Use Brand Storytelling on Your Website to Close More B2B Deals and Build Buyer Trust</h3></div></div></div><a href=\"/blog/brand-storytelling-to-close-b2b-deals\" class=\"blog_card_link w-inline-block\"></a></div></div><div role=\"listitem\" class=\"swiper-slide _w-dyn-item blog-item w-dyn-item\"><div class=\"blog_card_swiper\"><div class=\"blog_card_img_wrap\"><img src=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency.webp\" loading=\"lazy\" alt=\"\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency-p-500.webp 500w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency-p-800.webp 800w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency-p-1080.webp 1080w, https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency.webp 1412w\" class=\"blog_card_img\"></div><div class=\"blog_card_content\"><div class=\"blog_card_top\"><div class=\"w-dyn-list\"><div role=\"list\" class=\"blog_category_list is-swiper w-dyn-items\"><div role=\"listitem\" class=\"blog_category_item w-dyn-item\"><a href=\"/category/b2b-branding\" class=\"blog_card_tag is-small w-inline-block\"><div>B2B Branding</div></a></div></div></div><div class=\"blog_card_title_wrap\"><h3 class=\"blog_card_title\">How a Rebranding Agency Can Redefine Your B2B SaaS Identity and Boost Pipeline</h3></div></div></div><a href=\"/blog/rebranding-agency-can-boost-b2b-pipeline\" class=\"blog_card_link w-inline-block\"></a></div></div></div></div></div></div></div>",
+  "images": [
+    {
+      "src": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling.webp",
+      "alt": ""
+    },
+    {
+      "src": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.thethunderclap.com/category/web-design",
+      "text": "Web Design"
+    },
+    {
+      "href": "https://www.thethunderclap.com/category/revamp",
+      "text": "Revamp"
+    },
+    {
+      "href": "https://www.thethunderclap.com/blog/website-redesign-process",
+      "text": ""
+    },
+    {
+      "href": "https://www.thethunderclap.com/category/b2b-branding",
+      "text": "B2B Branding"
+    },
+    {
+      "href": "https://www.thethunderclap.com/blog/brand-storytelling-to-close-b2b-deals",
+      "text": ""
+    },
+    {
+      "href": "https://www.thethunderclap.com/category/b2b-branding",
+      "text": "B2B Branding"
+    },
+    {
+      "href": "https://www.thethunderclap.com/blog/rebranding-agency-can-boost-b2b-pipeline",
+      "text": ""
+    }
+  ]
+}

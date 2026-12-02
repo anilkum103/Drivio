@@ -1,0 +1,29 @@
+
+.work-reviews { padding-block: var(--site-section-space); background: #000; color: #e4ebee; }
+.work-reviews-inner { width: min(var(--site-content-width), calc(100% - var(--site-gutter) * 2)); margin-inline: auto; }
+#homepage-content main .work-reviews h2 { margin: 0; text-align: left; font-size: var(--site-h2); }
+.work-reviews h2 span { color: #abe5b1; }
+.work-reviews-track { position: relative; display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; }
+.work-reviews-track::-webkit-scrollbar { display: none; }
+.work-review-card { flex: 0 0 calc((100% - 24px) / 2); min-width: 0; min-height: 440px; padding: 32px; border: 1px solid #2b3e46; border-radius: 4px; background: #000; scroll-snap-align: start; display: flex; flex-direction: column; transition: background-color .35s; }
+.work-review-card[data-active="true"] { background: #1e2e34; }
+.work-review-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.work-review-stars { color: #abe5b1; font-size: 22px; letter-spacing: 4px; white-space: nowrap; }
+#homepage-content main .work-review-card blockquote { margin: 28px 0 48px; color: #afbdc3; font-size: var(--site-body); line-height: 1.65; }
+.work-review-footer { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.work-review-person { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.work-review-person > img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.work-review-person strong { font-size: var(--site-small); font-weight: 500; }
+#homepage-content main .work-review-person p { margin: 4px 0 0; font-size: var(--site-label); color: #afbdc3; line-height: 1.5; }
+.work-review-logo { width: 110px; height: 32px; object-fit: contain; flex-shrink: 0; }
+.work-reviews-controls { display: flex; justify-content: flex-end; gap: 12px; flex-shrink: 0; }
+.work-reviews-controls button { width: 44px; height: 44px; border: 1px solid #2b3e46; color: #abe5b1; background: transparent; cursor: pointer; }
+.work-reviews-controls button:hover:not(:disabled) { background: #1e2e34; }
+.work-reviews-controls button:disabled { opacity: .35; cursor: default; }
+.work-reviews :focus-visible { outline: 2px solid #abe5b1; outline-offset: -3px; }
+@media (max-width: 1000px) { .work-review-card { padding: 24px; } .work-review-footer { align-items: flex-start; flex-direction: column; } }
+@media (max-width: 700px) { .work-review-card { flex-basis: 100%; min-height: 440px; } .work-review-footer { flex-direction: row; align-items: center; gap: 12px; } .work-review-logo { width: 80px; } }
+@media (prefers-reduced-motion: reduce) { .work-reviews-track { scroll-behavior: auto; } .work-review-card { transition: none; } }
+
+.work-reviews-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: var(--site-section-space); }
+@media (max-width: 600px) { .work-reviews-heading { align-items: flex-start; gap: 16px; } .work-reviews-controls { gap: 8px; } }

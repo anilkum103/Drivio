@@ -1,0 +1,731 @@
+{
+  "sections": [
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/23d7ae04-680b1a22a71a911f1b562cb4_hero-image-1.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/1f29400b-680b1b6d8d2e7c7a01aa41c2_hero-decor-1.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/9f0a2dff-68223653dd86c43fd3b587f0_storylane-before.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b6053068-680b186ef194766848f53910_hero-image-4.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f319f2a3-680b1a2247c73b80a9f8f834_hero-image-2.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/149c83ce-680b1b6d710a7096fd0c3b22_hero-decor-2.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/77a126b7-680b186e64218f03c091d6d5_hero-image-5.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/ce2a9a2d-680b164b593f475e4b6babbc_hero-background-grid.svg",
+          "alt": "square grid"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/d6c6623f-67879c863f0ea1c62211e158_64803503be2a4454be24b0b3_sl-logo-1--2-.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/d35ce61a-67879be63dc3600b523f67cf_1720424161243--1-.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/afa29d87-688af006c4b9feb382a7484c_gear-icon.svg",
+          "alt": "gear"
+        },
+        {
+          "src": "/assets/web-design/fc0cf4dc-688af06af729089d1c34e784_smile-icon.svg",
+          "alt": "smile"
+        },
+        {
+          "src": "/assets/web-design/b32fb77a-684ae986d7bdada8c658f845_amazon.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6295b8c6-6809262603a113720dd0e8d9_razorpay.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/27e4034d-68092626783cad2ace96ed3e_storylane.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4782f629-692072021576d8f7e0408cab_factors-white-logo.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/fbb6d4e6-68092626f8e652d3501651cd_clearlyrated.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/efb4f7b7-69a6508aa480e79aff6811f4_Zamp.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b4e4cbb1-69a4e21a239bcfae7ee48275_room-master.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/cd083ea0-680926268e74d0a63dfaad39_z47.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/9512c8db-69a6508ae002206c60e071d7_veefin-group.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b9ce9321-69a6508aabe421faf6b6da8d_native-msg.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0a052eb7-69a6508ab92b9712a69389fa_101-genai.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/a9480ae0-680926267aceb54218c168da_Elevation.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0e7d2c21-69a6508aaf51ef9283eb2039_fill.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/c59d861a-69a6508a8a38b2a496e36c9a_pilvo.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/a34ad680-69a6508ae94622d813145472_spotdraft.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6954c132-69a6508c55696e2c280878ef_wizcommerce.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e830b9f9-69207202764c0c14a07d9d3e_dropit-white-logo.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b32fb77a-684ae986d7bdada8c658f845_amazon.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6295b8c6-6809262603a113720dd0e8d9_razorpay.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/27e4034d-68092626783cad2ace96ed3e_storylane.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4782f629-692072021576d8f7e0408cab_factors-white-logo.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/fbb6d4e6-68092626f8e652d3501651cd_clearlyrated.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/efb4f7b7-69a6508aa480e79aff6811f4_Zamp.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b4e4cbb1-69a4e21a239bcfae7ee48275_room-master.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/cd083ea0-680926268e74d0a63dfaad39_z47.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/9512c8db-69a6508ae002206c60e071d7_veefin-group.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b9ce9321-69a6508aabe421faf6b6da8d_native-msg.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0a052eb7-69a6508ab92b9712a69389fa_101-genai.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/a9480ae0-680926267aceb54218c168da_Elevation.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0e7d2c21-69a6508aaf51ef9283eb2039_fill.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/c59d861a-69a6508a8a38b2a496e36c9a_pilvo.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/a34ad680-69a6508ae94622d813145472_spotdraft.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6954c132-69a6508c55696e2c280878ef_wizcommerce.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e830b9f9-69207202764c0c14a07d9d3e_dropit-white-logo.svg",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/ff247886-690d45870a5d62b4e9a7c361_screen-frame.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/ff247886-690d45870a5d62b4e9a7c361_screen-frame.svg",
+          "alt": ""
+        }
+      ],
+      "videos": [
+        {
+          "src": "/assets/web-design/9be40f58-roommaster.mp4",
+          "poster": "/assets/web-design/b8c2b5fe-69259f13888ad035f2942f60_Storylane-1.webp"
+        },
+        {
+          "src": "/assets/web-design/800b5736-factors.mp4",
+          "poster": "/assets/web-design/3143f405-6925a0f40478a6b560e25cf2_Factors-1x.webp"
+        }
+      ]
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/0f947d2c-680ba3d433c0db2dfa8f076c_saas-menu-icon.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0f947d2c-680ba3d433c0db2dfa8f076c_saas-menu-icon.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/568a4d36-680ba06f22ec5623965fe6cf_covered-visual.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/058f7d13-681c375f66e06cf66cb4b42c_covered-visual2.webp",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/42cedd07-680bc36ac7a12dba98432e0c_bg-decor-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/d075a100-680bc3697698d2d89f6078d5_bg-decor-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/81268d0b-68105c106d425d903e5a2c2b_design-icon1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4ca5ccbf-68105d673aee92499197e2cc_design-icon2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/819273fe-68105d67526f2ea934250906_design-icon3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f07fc73a-68105d67030539fdc68b46d3_design-icon4.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/5aac042d-68105d678c6fc7cddc7c4c36_design-icon5.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e119d7fa-68105d6753d3e0d7f44c2092_design-icon6.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/53c0ed50-681c50ceb3a3a9a22b1a574a_storylane.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/671ccdee-68199a5d41dcc3432a43f698_testimonial-stars.svg",
+          "alt": "5 stars"
+        },
+        {
+          "src": "/assets/web-design/1206c84a-68199e29578d2027cdd2e850_qoute-decor.svg",
+          "alt": "quotation mark"
+        },
+        {
+          "src": "/assets/web-design/a2725509-67c96d9e698be8ba4b901422_anand-vatsy.webp",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/ff9e7153-680f86371a3095ef3ea8eaae_get-main.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4ca5ccbf-68105d673aee92499197e2cc_design-icon2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4ca5ccbf-68105d673aee92499197e2cc_design-icon2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/819273fe-68105d67526f2ea934250906_design-icon3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e119d7fa-68105d6753d3e0d7f44c2092_design-icon6.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/24fadbe9-68105479e5a8ff2c90d6b5af_get-icon3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/24fadbe9-68105479e5a8ff2c90d6b5af_get-icon3.svg",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/ce2a9a2d-680b164b593f475e4b6babbc_hero-background-grid.svg",
+          "alt": "square grid"
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/ae01b0fe-681c56c10308a2cae9890a42_design.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f7d6dbee-681c54e979144c52ccccfd27_mobile-first.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/cc9e2fe1-681c557a7b2aa3456f65e0b4_support.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e2250620-680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/89eb2845-681c5666d1f58bcc9e4c41f2_seo.webp",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/2ff12298-6755711c7e43f830d1fad09c_webflow.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/88450dac-677d2ab692db16129201105f_image.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/817ece79-677d2a8ad954f85be9ad23b0_anisha.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6ab8aaca-67abc50faee16303bdd59302_Team-Photo-1.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/31848dd7-677d2b1d0ac313723e12982f_kiran.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/54884c98-67553d64d23c6b347882bc88_image-5.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4412c9bb-6750554235e4ea7f13aef89c_image-2.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f22badcc-67553d64000adc9632238cab_image-1.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/81dc22e8-677d2ae07320017c57eab7bb_rachana.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/76f2cad0-6810575c22f5af5704c28a0e_bheru.webp",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/95e9e846-68106ebc84b0d355fe332095_goals-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4b083be4-68106ebc057ed5f75982786e_goals-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/b5bc7565-68106ebc194fa8e703048049_strategy-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/500d131a-68106ebc26babb163c1f477e_strategy-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/550d9094-68106ebcf03abf5dd0a23dd5_strategy-3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f77743b0-68106ebcfe7259456890d3fb_branding-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/50f02181-68106ebc27481fbda1dd3ba4_branding-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/61607ee3-68106ebc2b1bc2c1e99218ce_branding-3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/c9eaaa4b-68106ebc04f7e5eb67f627d1_copywriting-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/53275128-68106ebceee490efc5c7c94f_copywriting-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/efa44a58-68106ebc38e04c056b93c059_design-2.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/edfbfb88-68106ebc87586b36faf023b4_design-3.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/9e1689ca-68106ebd48460e8b171d3e3e_design-1.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/74fd90cf-680eff99257aa316f1a18f7e_design-2.avif",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/cc1c0803-68106ebc961921106f87e592_fullstack.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/2ff12298-6755711c7e43f830d1fad09c_webflow.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/88450dac-677d2ab692db16129201105f_image.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/817ece79-677d2a8ad954f85be9ad23b0_anisha.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/6ab8aaca-67abc50faee16303bdd59302_Team-Photo-1.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/31848dd7-677d2b1d0ac313723e12982f_kiran.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/54884c98-67553d64d23c6b347882bc88_image-5.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4412c9bb-6750554235e4ea7f13aef89c_image-2.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f22badcc-67553d64000adc9632238cab_image-1.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/81dc22e8-677d2ae07320017c57eab7bb_rachana.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/76f2cad0-6810575c22f5af5704c28a0e_bheru.webp",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/9f0a2dff-68223653dd86c43fd3b587f0_storylane-before.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/d551c85e-681c40a77131e42d7bfada2b_explore-arrow.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/124da70b-67b6b00b16844089f34d7ea6_storylane-website.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/a2725509-67c96d9e698be8ba4b901422_anand-vatsy.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/53c0ed50-681c50ceb3a3a9a22b1a574a_storylane.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4cf1e675-681c4fdd0a447f02c898451a_stars.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/25271f2e-681c495aea005cf43f98d61d_before-img.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/4337f174-681c49585d420051d6019958_after-img.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/db2779db-681c49598e35f97c746dc27b_after.svg",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/d5ac52d6-6810d7b5a0fa38a997e9ed01_24-7.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f58d1fa9-6810d7b54aeb199ce88cf173_updated-stack.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/cfd1d16e-6810d7b5e0dced081f6e749e_reliable-team.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/e352e5e1-6810d7b57192c7f82c5e93b9_project-manger.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/d025fdc5-6810d7b5e2eaca6c7799171a_designer-developers.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/0ec845f6-6810d7b5c8da819cb5ba9954_support-chat.svg",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    },
+    {
+      "images": [
+        {
+          "src": "/assets/web-design/a6790a54-66e1d6ca890db8e8237a7251_Grid.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/f80edffa-66e1dd59336715c68a0f1925_Background.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/d4fd3bca-66e1e0a166afe7917286d933_rocket.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/91b2015f-66e1e0a1ac4d6296a8bd314f_smily.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/06aeff44-66e1e0a1228cbc8f67bc8d14_hand-shake.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/c2d78738-66e1e0a14703b5ce65733fbd_prize.svg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/7f1ed3a7-68093869094a26b8f7ba089d_Ayush.webp",
+          "alt": "Ayush"
+        },
+        {
+          "src": "/assets/web-design/093bc2df-6945b15ce1c7617de0f9a37c_image--3-.webp",
+          "alt": ""
+        },
+        {
+          "src": "/assets/web-design/7658678c-68093ab533455e33130c97a4_30min.svg",
+          "alt": ""
+        }
+      ],
+      "videos": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Factors.ai",
+      "href": "https://www.factors.ai/",
+      "src": "/assets/web-design/ae53f8df-696767a7f79bd52ea64b20f0_Factors-Thumbnail.avif"
+    },
+    {
+      "name": "Roommaster",
+      "href": "https://www.roommaster.com/",
+      "src": "/assets/web-design/b5de84ce-696769da7137fcf41ed4bc57_Roommaster-Thumbnail.avif"
+    },
+    {
+      "name": "Deductive",
+      "href": "https://www.deductive.ai/",
+      "src": "/assets/web-design/c4df882d-696768aabd4fbe474fdfc968_Deductive-Thumbnail.avif"
+    },
+    {
+      "name": "FillHQ",
+      "href": "https://www.fillhq.com/",
+      "src": "/assets/web-design/129919b9-696769e6a1bce0abd5b2d253_FillHQ-Thumbnail.avif"
+    },
+    {
+      "name": "Amazon",
+      "href": "/work",
+      "src": "/assets/web-design/amazon-thumbnail.avif"
+    },
+    {
+      "name": "Spacewalk",
+      "href": "https://www.spacewalk.ai/",
+      "src": "/assets/web-design/f420a067-6967699cdef04aa1be69cadd_Spacewalke-Thumbnail.avif"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What makes a SaaS website really effective?",
+      "answer": "An effective SaaS website needs clear messaging that captures attention, an intuitive user journey, and design elements that highlight your SaaS's unique features. Most importantly, it should be optimized for conversions, turning visitors into leads and customers."
+    },
+    {
+      "question": "How does Drivio approach SaaS website design?",
+      "answer": "We start by diving deep into your product, target audience, and business goals. Then, we build the initial design and copy wireframes to get you a taste of how it would work. We then craft a website that speaks directly to your ideal customers, addresses their pain points, and positions your SaaS as the solution."
+    },
+    {
+      "question": "Has Drivio designed websites for other SaaS companies?",
+      "answer": "Absolutely! We have extensive experience working with SaaS companies of all sizes. See our portfolio of work here."
+    },
+    {
+      "question": "How long does it take to create a SaaS website?",
+      "answer": "Typically, we can design and develop a fully custom SaaS website in about 8-12 weeks. However, the timeline can vary depending on the project's complexity and specific requirements. We'll provide you with a detailed timeline at the start of the project, so you'll have clear expectations throughout the process."
+    },
+    {
+      "question": "How do you manage SaaS website projects?",
+      "answer": "We use a project management approach that keeps things on track and our clients in the loop. You'll have a dedicated team and a single point of contact throughout the project. We use project management tools and regular check-ins to ensure smooth communication."
+    }
+  ]
+}

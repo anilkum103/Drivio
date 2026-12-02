@@ -1,0 +1,90 @@
+.tc-home:has(> .tc-process) { background: #070d0f; }
+.tc-process > .tc-label { display: inline-block; border: 1px solid #abe5b1; padding: 4px 10px; margin-bottom: 24px; }
+.program-timeline {
+  position: relative;
+  isolation: isolate;
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  border: 1px solid #28383c;
+  background: repeating-linear-gradient(90deg, transparent 0, transparent calc(10% - 1px), #28383c calc(10% - 1px), #28383c 10%);
+}
+.program-timeline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent calc(20% - 1px), #abe5b1 calc(20% - 1px), #abe5b1 20%, transparent 20%, transparent calc(50% - 1px), #abe5b1 calc(50% - 1px), #abe5b1 50%, transparent 50%, transparent calc(80% - 1px), #abe5b1 calc(80% - 1px), #abe5b1 80%, transparent 80%);
+}
+.program-phase { --phase-color: #fff; --phase-start: 2.8%; --phase-width: 25%; position: relative; padding: 4px 0; border-bottom: 1px solid #28383c; }
+.program-phase:last-child { border-bottom: 0; }
+.program-phase-1 { --phase-color: #ffbf00; --phase-start: 10%; --phase-width: 34%; }
+.program-phase-2 { --phase-color: #ff454f; --phase-start: 20%; --phase-width: 45%; }
+.program-phase-3 { --phase-color: #a169ff; --phase-start: 50%; --phase-width: 31%; }
+.program-phase-4 { --phase-color: #abe5b1; --phase-start: 80%; --phase-width: 20%; }
+.program-label { position: absolute; inset: 4px auto 4px 0; display: flex; align-items: center; justify-content: center; width: 26px; writing-mode: vertical-rl; transform: rotate(180deg); background: var(--phase-color); color: #070d0f; font: 500 13px var(--font-mono), monospace; text-transform: uppercase; letter-spacing: .02em; }
+.program-card { position: relative; isolation: isolate; min-height: 134px; width: var(--phase-width); margin-left: var(--phase-start); padding: 18px 24px; border-left: 4px solid #abe5b1; background: #0f1518; }
+.program-phase-0 .program-card { border-color: #fff; }
+.program-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #91dab900, #91dab940); opacity: .35; transition: opacity .3s ease; }
+.program-card:hover::before, .program-label:hover + .program-card::before { opacity: .7; }
+.program-week { display: inline-block; position: relative; z-index: 1; border: 1px solid #abe5b1; padding: 4px 9px; color: #abe5b1; font: 12px/1.5 var(--font-mono), monospace; text-transform: uppercase; }
+#homepage-content main .program-card h3 { position: relative; z-index: 1; margin: 16px 0 0; color: #f4f4f4; font-size: 20px; font-weight: 500; line-height: 1.4; letter-spacing: -.02em; text-wrap: initial; }
+.tc-home .program-icon { position: absolute; z-index: -1; right: 0; top: 0; width: 112px; height: auto; object-fit: contain; }
+.tc-process .tc-actions { justify-content: center; margin-top: 40px; }
+@media (max-width: 1100px) and (min-width: 768px) {
+  .program-card { padding-inline: 16px; }
+  .program-phase-4 { --phase-start: 75%; --phase-width: 25%; }
+  #homepage-content main .program-card h3 { font-size: 18px; }
+  .tc-home .program-icon { width: 90px; }
+}
+@media (max-width: 767px) {
+  .tc-process .tc-heading-row { grid-template-columns: 1fr; gap: 24px; }
+  .program-timeline { border: 0; background: none; }
+  .program-timeline::before { display: none; }
+  .program-phase { padding: 0; margin-bottom: 10px; border: 0; }
+  .program-label { inset-block: 0; }
+  .program-card { width: calc(100% - 34px); margin-left: 34px; min-height: 104px; padding: 14px 16px; border-color: var(--phase-color); }
+  .program-title-break { display: none; }
+  #homepage-content main .program-card h3 { font-size: 17px; margin-top: 16px; }
+  .tc-home .program-icon { width: 90px; }
+  .program-week { font-size: 11px; }
+}
+/* Keep the desktop program compact while preserving section padding. */
+@media (min-width: 900px) and (min-height: 560px) {
+  #homepage-content main .tc-process {
+    min-height: calc(100svh - 64px);
+    padding-block: var(--site-section-space);
+    display: grid;
+    grid-template-rows: auto auto minmax(400px, 1fr) auto;
+    gap: clamp(10px, 1.5svh, 20px);
+    scroll-margin-top: 64px;
+  }
+  #homepage-content main .tc-process > .tc-label { justify-self: start; margin: 0; }
+  #homepage-content main .tc-process .tc-heading-row { margin: 0; gap: 32px; }
+  #homepage-content main .tc-process h2 { font-size: clamp(26px, 3.6svh, 36px); }
+  #homepage-content main .tc-process .tc-heading-row > p { font-size: 14px; line-height: 1.5; }
+  .tc-process .program-timeline { margin: 0; min-height: 0; display: grid; grid-template-rows: repeat(5, minmax(0, 1fr)); }
+  .tc-process .program-phase { min-height: 0; padding-block: 3px; }
+  .tc-process .program-card { height: 100%; min-height: 0; padding: clamp(8px, 1.2svh, 16px) 16px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .tc-process .program-label { inset-block: 3px; font-size: 11px; }
+  .tc-process .program-week { font-size: 10px; line-height: 1.2; padding: 3px 7px; }
+  #homepage-content main .tc-process .program-card h3 { margin-top: clamp(4px, .8svh, 10px); font-size: clamp(16px, 2svh, 20px); line-height: 1.2; }
+  .tc-process .program-icon { width: auto; height: min(100%, 100px); }
+  .tc-process .tc-actions { margin: 0; }
+  .tc-home .tc-process .tc-button { padding-block: 8px; }
+}
+@media (min-width: 900px) and (min-height: 560px) and (max-height: 740px) {
+  #homepage-content main .tc-process { gap: 12px; }
+  #homepage-content main .tc-process > .tc-label { padding: 3px 8px; font-size: 10px; }
+  #homepage-content main .tc-process h2 { font-size: 24px; line-height: 1.15; }
+  #homepage-content main .tc-process .tc-heading-row > p { font-size: 12px; line-height: 1.4; }
+  .tc-process .program-card { padding: 5px 12px; }
+  .tc-process .program-week { font-size: 9px; padding: 2px 5px; }
+  #homepage-content main .tc-process .program-card h3 { margin-top: 4px; font-size: 14px; line-height: 1.2; }
+  .tc-process .program-title-break { display: none; }
+  .tc-process .program-label { font-size: 10px; }
+  .tc-process .program-icon { max-height: 56px; }
+  .tc-home .tc-process .tc-button { min-height: 36px; padding-block: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .program-card::before { transition: none; } }

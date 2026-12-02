@@ -1,0 +1,874 @@
+[
+  {
+    "class": "section_saas_hero",
+    "text": "SaaS Website Design Agency\nWe design beautiful websites that help your SaaS stand out\n\nWe craft websites that demand attention and explain your SaaS clearly. The websites we build look good, work well, and help you sell more. It's that simple.\n\nBOOK A STRATEGY CALL",
+    "html": "<section class=\"section_saas_hero\"><div class=\"padding-global z-index-1\"><div class=\"container-large\"><div class=\"saas_hero_content\"><div class=\"saas_hero_header max-width-large\"><h1 class=\"saas_hero_tag text-align-center margin-bottom margin-small\" style=\"translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0%);\"><span class=\"dark-green\">SaaS Website Design Agency</span></h1><h2 class=\"saas_hero_heading text-color-neutral-2 margin-bottom margin-small saas_h2\" style=\"translate: none; rotate: none; scale: none; opacity: 1; transform: translate3d(0px, 0%, 0px);\">We design beautiful websites that help your <span class=\"saas_hero_span text-color-roaring-green\">SaaS stand out</span></h2><div class=\"saas_hero_subheader max-width-large margin-bottom margin-large\" style=\"translate: none; rotate: none; scale: none; opacity: 0.9989; transform: translate3d(0px, 0.0582%, 0px);\"><p class=\"saas_hero_para text-color-neutral\">We craft websites that demand attention and explain your SaaS clearly. The websites we build look good, work well, and help you sell more. It's that simple.</p></div><div class=\"button-group is-center\" style=\"translate: none; rotate: none; scale: none; opacity: 0.9915; transform: translate3d(0px, 0.566%, 0px);\"><div class=\"btn-wrapper is-secondary\"><div css-pointer-events=\"none\" class=\"btn-bg-wrap\" style=\"will-change: transform; transform: translate3d(0%, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"><div class=\"btn-circle-wrap\"><div class=\"btn-bg-circle is-secondary\" style=\"transform: translate3d(0px, 0px, 0px) scale3d(0, 0, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"></div></div></div><a href=\"/contact-us\" class=\"cta w-inline-block is-secondary\"><div class=\"cta_content-wrap\"><div class=\"cta_text is-secondary\">Book a Strategy Call</div></div></a></div></div></div><div class=\"saas_hero_visual_wrap\"><div class=\"saas_hero_image_wrapper is-left\"><div class=\"saas_top_visual_wrap is-left\" style=\"translate: none; rotate: none; scale: none; opacity: 0.8669; transform: translate3d(0px, 3.9927%, 0px) scale(0, 0);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1a22a71a911f1b562cb4_hero-image-1.avif\" loading=\"lazy\" alt=\"\" class=\"saas_top_visual\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1b6d8d2e7c7a01aa41c2_hero-decor-1.avif\" loading=\"lazy\" alt=\"\" class=\"saas_top_decor-1\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(-135%, -40%);\"></div><div class=\"saas_hero_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0.7544; transform: translate3d(0px, 7.3691%, 0px);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp\" loading=\"lazy\" sizes=\"(max-width: 1588px) 100vw, 1588px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp 1588w\" alt=\"\"></div></div><div class=\"saas_hero_image_wrapper is-center\"><div class=\"saas_hero_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0.5821; transform: translate3d(0px, 12.5356%, 0px);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186ef194766848f53910_hero-image-4.avif\" loading=\"lazy\" sizes=\"(max-width: 862px) 100vw, 862px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186ef194766848f53910_hero-image-4-p-500.avif 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186ef194766848f53910_hero-image-4.avif 862w\" alt=\"\"></div></div><div class=\"saas_hero_image_wrapper is-right\"><div class=\"saas_top_visual_wrap is-right\" style=\"translate: none; rotate: none; scale: none; opacity: 0.3322; transform: translate3d(0px, 20.0353%, 0px) scale(0, 0);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1a2247c73b80a9f8f834_hero-image-2.avif\" loading=\"lazy\" alt=\"\" class=\"saas_top_visual\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1b6d710a7096fd0c3b22_hero-decor-2.avif\" loading=\"lazy\" alt=\"\" class=\"saas_top_decor-2\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(135%, -120%);\"></div><div class=\"saas_hero_image is-right\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(0px, 30%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186e64218f03c091d6d5_hero-image-5.avif\" loading=\"lazy\" alt=\"\"></div></div></div></div></div></div><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b164b593f475e4b6babbc_hero-background-grid.svg\" loading=\"eager\" fetchpriority=\"high\" alt=\"square grid\" class=\"saas_visual_bg\"></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1a22a71a911f1b562cb4_hero-image-1.avif",
+        "alt": "",
+        "class": "saas_top_visual"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1b6d8d2e7c7a01aa41c2_hero-decor-1.avif",
+        "alt": "",
+        "class": "saas_top_decor-1"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186ef194766848f53910_hero-image-4.avif",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1a2247c73b80a9f8f834_hero-image-2.avif",
+        "alt": "",
+        "class": "saas_top_visual"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b1b6d710a7096fd0c3b22_hero-decor-2.avif",
+        "alt": "",
+        "class": "saas_top_decor-2"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b186e64218f03c091d6d5_hero-image-5.avif",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b164b593f475e4b6babbc_hero-background-grid.svg",
+        "alt": "square grid",
+        "class": "saas_visual_bg"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_agency-partner",
+    "text": "ThunderClap dove deep into the research for our product, from strategy to design and development, all with a sharp focus on CRO. We couldn't have asked for better partners.\nAnkita Chaturvedi,\nGTM Lead, Shopline\n140+\nWebsites managed\n50%\nAverage increase in leads\n100+ teams trust us with Webflow development",
+    "html": "<section class=\"section_agency-partner\"><div class=\"hide w-embed\"><style>\n.agency-partner_logo_track {\n  will-change: transform;\n  animation: marquee-horizontal 45s linear infinite;\n  /* manipulate the speed of the marquee by changing \"30s\" above */\n}\n\n@keyframes marquee-horizontal {\n  from { transform: translateX(0); }\n  to { transform: translateX(-50%); }\n}\n\n.work-stat_block.enterprise-stat.stats-horizontal {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-start;\n  flex-direction: row;\n}\n\n@media screen and (max-width: 991px) {\n  .work-stat_block.enterprise-stat.stats-horizontal {\n    flex-direction: column;\n  }\n}\n\n@media screen and (max-width: 767px) {\n  .work-stat_block.enterprise-stat.stats-horizontal {\n    flex-direction: row;\n  }\n}\n</style></div><div class=\"padding-global padding-section-midlarge\"><div class=\"agency_partner_content\"><div class=\"container-large\"><div class=\"agency_partner-wrapper wrap-right\"><div class=\"enterprise_partner-text\"><div class=\"slider-header\"><div class=\"slider-header_logo\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879c863f0ea1c62211e158_64803503be2a4454be24b0b3_sl-logo%201%20(2).svg\" loading=\"lazy\" alt=\"\"></div><div class=\"slider-header_stars\"><div class=\"w-embed\"><svg width=\"150\" height=\"25\" viewBox=\"-50 0 200 25\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.931 3.25078C11.2304 2.32947 12.5338 2.32947 12.8331 3.25078L14.3251 7.84272C14.459 8.25474 14.843 8.5337 15.2762 8.5337H20.1044C21.0732 8.5337 21.4759 9.77331 20.6922 10.3427L16.7861 13.1807C16.4356 13.4353 16.2889 13.8867 16.4228 14.2987L17.9148 18.8907C18.2142 19.812 17.1597 20.5781 16.376 20.0087L12.4699 17.1707C12.1194 16.9161 11.6448 16.9161 11.2943 17.1707L7.38815 20.0087C6.60443 20.5781 5.54995 19.812 5.84931 18.8907L7.34132 14.2987C7.47519 13.8867 7.32853 13.4353 6.97805 13.1807L3.07191 10.3427C2.2882 9.77331 2.69097 8.5337 3.6597 8.5337H8.48794C8.92117 8.5337 9.30513 8.25474 9.439 7.84272L10.931 3.25078Z\" fill=\"#90C0A6\"></path>\n<path d=\"M37.2416 3.25078C37.5409 2.32947 38.8443 2.32947 39.1437 3.25078L40.6357 7.84272C40.7696 8.25474 41.1535 8.5337 41.5867 8.5337H46.415C47.3837 8.5337 47.7865 9.77331 47.0028 10.3427L43.0966 13.1807C42.7461 13.4353 42.5995 13.8867 42.7334 14.2987L44.2254 18.8907C44.5247 19.812 43.4702 20.5781 42.6865 20.0087L38.7804 17.1707C38.4299 16.9161 37.9553 16.9161 37.6048 17.1707L33.6987 20.0087C32.915 20.5781 31.8605 19.812 32.1599 18.8907L33.6519 14.2987C33.7857 13.8867 33.6391 13.4353 33.2886 13.1807L29.3825 10.3427C28.5987 9.77331 29.0015 8.5337 29.9702 8.5337H34.7985C35.2317 8.5337 35.6157 8.25474 35.7495 7.84272L37.2416 3.25078Z\" fill=\"#90C0A6\"></path>\n<path d=\"M63.5502 3.25078C63.8495 2.32947 65.1529 2.32947 65.4523 3.25078L66.9443 7.84272C67.0781 8.25474 67.4621 8.5337 67.8953 8.5337H72.7236C73.6923 8.5337 74.0951 9.77331 73.3114 10.3427L69.4052 13.1807C69.0547 13.4353 68.9081 13.8867 69.042 14.2987L70.534 18.8907C70.8333 19.812 69.7788 20.5781 68.9951 20.0087L65.089 17.1707C64.7385 16.9161 64.2639 16.9161 63.9134 17.1707L60.0073 20.0087C59.2236 20.5781 58.1691 19.812 58.4684 18.8907L59.9605 14.2987C60.0943 13.8867 59.9477 13.4353 59.5972 13.1807L55.6911 10.3427C54.9073 9.77331 55.3101 8.5337 56.2788 8.5337H61.1071C61.5403 8.5337 61.9243 8.25474 62.0581 7.84272L63.5502 3.25078Z\" fill=\"#90C0A6\"></path>\n<path d=\"M89.8587 3.25078C90.1581 2.32947 91.4615 2.32947 91.7609 3.25078L93.2529 7.84272C93.3867 8.25474 93.7707 8.5337 94.2039 8.5337H99.0322C100.001 8.5337 100.404 9.77331 99.62 10.3427L95.7138 13.1807C95.3633 13.4353 95.2167 13.8867 95.3506 14.2987L96.8426 18.8907C97.1419 19.812 96.0874 20.5781 95.3037 20.0087L91.3976 17.1707C91.0471 16.9161 90.5725 16.9161 90.222 17.1707L86.3159 20.0087C85.5322 20.5781 84.4777 19.812 84.777 18.8907L86.2691 14.2987C86.4029 13.8867 86.2563 13.4353 85.9058 13.1807L81.9996 10.3427C81.2159 9.77331 81.6187 8.5337 82.5874 8.5337H87.4157C87.8489 8.5337 88.2329 8.25474 88.3667 7.84272L89.8587 3.25078Z\" fill=\"#90C0A6\"></path>\n<path d=\"M116.167 3.25078C116.467 2.32947 117.77 2.32947 118.069 3.25078L119.561 7.84272C119.695 8.25474 120.079 8.5337 120.513 8.5337H125.341C126.309 8.5337 126.712 9.77331 125.929 10.3427L122.022 13.1807C121.672 13.4353 121.525 13.8867 121.659 14.2987L123.151 18.8907C123.451 19.812 122.396 20.5781 121.612 20.0087L117.706 17.1707C117.356 16.9161 116.881 16.9161 116.531 17.1707L112.624 20.0087C111.841 20.5781 110.786 19.812 111.086 18.8907L112.578 14.2987C112.712 13.8867 112.565 13.4353 112.214 13.1807L108.308 10.3427C107.525 9.77331 107.927 8.5337 108.896 8.5337H113.724C114.157 8.5337 114.541 8.25474 114.675 7.84272L116.167 3.25078Z\" fill=\"#90C0A6\"></path>\n</svg></div></div></div><div class=\"quote-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 255 225\" fill=\"none\" class=\"svg-auto\"><path opacity=\"0.2\" d=\"M131.349 224.205L131.349 147.739C131.349 108.157 140.345 75.7713 158.337 50.5825C176.329 24.7941 202.717 8.0016 237.502 0.205078L237.502 40.687C218.31 45.4848 204.217 54.4808 195.221 67.6749C186.225 80.2693 180.527 96.462 178.128 116.253H219.51L219.51 224.205H131.349ZM-1.66791e-06 224.205L-1.09854e-06 147.739C-8.03813e-07 108.157 8.6961 75.7713 26.0883 50.5825C44.0803 24.7941 70.4684 8.0016 105.253 0.205078L105.253 40.687C86.6612 45.4848 72.5675 54.4808 62.9718 67.6749C53.9758 80.2693 48.5783 96.462 46.7791 116.253H87.2609L87.2609 224.205H-1.66791e-06Z\" fill=\"currentColor\"></path></svg></div><div class=\"spacer--75rem\"></div><div class=\"spacer--75rem\"></div><div class=\"text-size-medium light-grey\">ThunderClap dove deep into the research for our product, from strategy to design and development, all with a sharp focus on CRO. We couldn't have asked for better partners.</div><div class=\"spacer--75rem\"></div><div class=\"spacer--75rem\"></div><div class=\"slider-testimonial_person\"><div class=\"slider-testimonial_person-img\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879be63dc3600b523f67cf_1720424161243%20(1).jpeg\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879be63dc3600b523f67cf_1720424161243%20(1)-p-500.jpeg 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879be63dc3600b523f67cf_1720424161243%20(1).jpeg 800w\" alt=\"\" class=\"image-auto\"></div><div><div class=\"text-height-1-25\">Ankita Chaturvedi,</div><div class=\"text-color-grey-2\"><strong>GTM Lead, Shopline</strong></div></div></div></div><div class=\"stats-wrap\"><div class=\"work-stat_block enterprise-stat\"><div class=\"work-stat_text-wrapper\"><div class=\"stat-text _3-75rem\"><span fs-numbercount-end=\"129\" fs-numbercount-element=\"number\" role=\"marquee\" aria-roledescription=\"Number count animation from 0 to 129\" aria-description=\"Number count animation from 0 to 129\">140</span>+</div><div class=\"text-size-medium light-grey\">Websites managed</div><div class=\"spacer--75rem\"></div></div><div class=\"work-stat_icon-wrapper\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/688af006c4b9feb382a7484c_gear-icon.svg\" loading=\"lazy\" alt=\"gear\" class=\"work-stat_icon\"></div></div><div class=\"work-stat_block enterprise-stat\"><div class=\"work-stat_text-wrapper\"><div class=\"stat-text _3-75rem\"><span fs-numbercount-end=\"50\" fs-numbercount-element=\"number\" role=\"marquee\" aria-roledescription=\"Number count animation from 0 to 50\" aria-description=\"Number count animation from 0 to 50\">50</span>%</div><div class=\"text-size-medium light-grey\">Average increase in leads</div><div class=\"spacer--75rem\"></div></div><div class=\"work-stat_icon-wrapper\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/688af06af729089d1c34e784_smile-icon.svg\" loading=\"lazy\" alt=\"smile\" class=\"work-stat_icon\"></div></div></div></div><div class=\"agency_partner-wrapper\"><div class=\"agency_partner-text-lg\"><div><span class=\"text-color-roaring-green\">100+</span> teams trust us with Webflow development</div></div><div class=\"agency-partner_logo_marquee\"><div class=\"agency-partner_logo_track\"><div class=\"client_marquee_list\"><div class=\"client_marquee_item is-amazon\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-razorpay\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-storylane\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-factors\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-clearlyrated\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-zamp\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-roommaster\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-z47\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-veefin\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-nativemsg\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-genai\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-elevation\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-fill\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-plivo\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-spotdraft\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-wizcommerce\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-dropit\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"client_marquee_list\"><div class=\"client_marquee_item is-amazon\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-razorpay\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-storylane\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-factors\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-clearlyrated\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-zamp\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-roommaster\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-z47\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-veefin\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-nativemsg\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-genai\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-elevation\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-fill\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-plivo\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-spotdraft\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-wizcommerce\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"client_marquee_item is-dropit\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div></div></div><div class=\"agency-partner_svg-1\"><div class=\"agency-partner_decor-1\"><div class=\"agency-partner_decor-2\"></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879c863f0ea1c62211e158_64803503be2a4454be24b0b3_sl-logo%201%20(2).svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67879be63dc3600b523f67cf_1720424161243%20(1).jpeg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/688af006c4b9feb382a7484c_gear-icon.svg",
+        "alt": "gear",
+        "class": "work-stat_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/688af06af729089d1c34e784_smile-icon.svg",
+        "alt": "smile",
+        "class": "work-stat_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg",
+        "alt": "",
+        "class": "image-auto"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_transform",
+    "text": "High-Growth B2B SaaS Companies have transformed their websites with ThunderClap\nRoommaster\nSaas\nFactors.ai\nSaas",
+    "html": "<section id=\"Work\" class=\"section_transform\"><div class=\"padding-global padding-section-medium\"><div class=\"container-large\"><div class=\"transform_component\"><div class=\"transform_top is-lead\"><h2 class=\"lead_title_wrap heading-style-h2\"><span class=\"text-highlight-green\">High-Growth B2B SaaS Companies</span> have transformed their websites with <span class=\"text-highlight-green\">ThunderClap</span></h2></div><div class=\"transform_bottom is-lead\"><div data-opacity=\"\" class=\"transform_card\"><div class=\"transform_card_top small\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"transform_card_video_wrap\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/690d45870a5d62b4e9a7c361_screen%20frame.svg\" alt=\"\" class=\"transform_card_video_screen\"><div class=\"transform_card_video_wrap\"><div class=\"transform_video w-embed\"><video class=\"transform-card-video\" src=\"https://thunderclap-assets.netlify.app/before-after/roommaster.mp4\" poster=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69259f13888ad035f2942f60_Storylane%201.webp\" muted=\"\" autoplay=\"\" loop=\"\" playsinline=\"\" preload=\"none\" style=\"width:100%; height:auto; display:block; object-fit:cover;\">\n</video></div></div></div></div><div class=\"transform_card_bottom\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"transfor_card_top_wrap\"><div class=\"transform_card_logo is-storylane\"><div class=\"transform_card_company text-size-xlarge\">Roommaster</div></div><div class=\"transform_card_industry\"><div class=\"transform_card_para text-size-xlarge\">Saas</div></div></div><div class=\"transform_card_divider\"></div><div class=\"transform_card_details\"><div class=\"transform_card_client\"><div class=\"transform_card_title text-size-small\">Client Name</div><div class=\"transform_card_para text-size-medium\">Akash Bansal and Nalin Senthamil</div></div><div class=\"transform_card_industry\"><div class=\"transform_card_title text-size-small\">Industry</div><div class=\"transform_card_para text-size-medium\">Automotive</div></div></div></div></div><div data-opacity=\"\" class=\"transform_card\"><div class=\"transform_card_top small\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"transform_card_video_wrap\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/690d45870a5d62b4e9a7c361_screen%20frame.svg\" alt=\"\" class=\"transform_card_video_screen\"><div class=\"transform_card_video_wrap\"><div class=\"transform_video w-embed\"><video class=\"transform-card-video\" src=\"https://thunderclap-assets.netlify.app/before-after/factors.mp4\" poster=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6925a0f40478a6b560e25cf2_Factors%201x.webp\" muted=\"\" autoplay=\"\" loop=\"\" playsinline=\"\" preload=\"none\" style=\"width:100%; height:auto; display:block; object-fit:cover;\">\n</video></div></div></div></div><div class=\"transform_card_bottom\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"transfor_card_top_wrap\"><div class=\"transform_card_logo is-storylane\"><div class=\"transform_card_company text-size-xlarge\">Factors.ai</div></div><div class=\"transform_card_industry\"><div class=\"transform_card_para text-size-xlarge\">Saas</div></div></div><div class=\"transform_card_divider\"></div><div class=\"transform_card_details\"><div class=\"transform_card_client\"><div class=\"transform_card_title text-size-small\">Client Name</div><div class=\"transform_card_para text-size-medium\">Srikrishna S., Praveen Das, and Aravind M.</div></div><div class=\"transform_card_industry\"><div class=\"transform_card_title text-size-small\">Industry</div><div class=\"transform_card_para text-size-medium\">Automotive</div></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/690d45870a5d62b4e9a7c361_screen%20frame.svg",
+        "alt": "",
+        "class": "transform_card_video_screen"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/690d45870a5d62b4e9a7c361_screen%20frame.svg",
+        "alt": "",
+        "class": "transform_card_video_screen"
+      }
+    ],
+    "videos": [
+      {
+        "src": "https://thunderclap-assets.netlify.app/before-after/roommaster.mp4",
+        "poster": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69259f13888ad035f2942f60_Storylane%201.webp"
+      },
+      {
+        "src": "https://thunderclap-assets.netlify.app/before-after/factors.mp4",
+        "poster": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6925a0f40478a6b560e25cf2_Factors%201x.webp"
+      }
+    ],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_covered",
+    "text": "We've got all your SaaS website design needs covered\nNew SaaS Websites\n\nStarting from scratch? No problem. We'll build you a site that looks great, works smoothly, and helps you sell more.\n\nSaaS Website Revamps\n\nAlready have a site but it's not doing the job? We'll freshen it up and make it work harder for your business.",
+    "html": "<section class=\"section_saas_covered\"><div class=\"padding-global padding-section-midlarge\"><div class=\"container-large\"><div data-opacity=\"\" class=\"saas_covered_content\"><div class=\"saas_covered_header\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><h2 class=\"saas_covered_heading max-width-large\">We've got all your SaaS website design needs covered</h2></div><div class=\"saas_covered_accoridan\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div data-current=\"Tab 1\" data-easing=\"ease\" data-duration-in=\"300\" data-duration-out=\"100\" class=\"saas_covered_tab w-tabs\"><div r-automatic-tabs=\"5\" class=\"saas_covered_menu w-tab-menu\" role=\"tablist\"><a data-w-tab=\"Tab 1\" class=\"saas_covered_link w-inline-block w-tab-link w--current\" id=\"w-tabs-0-data-w-tab-0\" href=\"#w-tabs-0-data-w-pane-0\" role=\"tab\" aria-controls=\"w-tabs-0-data-w-pane-0\" aria-selected=\"true\"><div class=\"saas_covered_inner\"><div class=\"saas_covered_toggle\"><h3 class=\"saas_covered_subheading heading-style-h5\">New SaaS Websites</h3><div class=\"saas_covered_icon icon-embed-xsmall\" style=\"transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(180deg) skew(0deg, 0deg); transform-style: preserve-3d;\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba3d433c0db2dfa8f076c_saas-menu-icon.svg\" loading=\"lazy\" alt=\"\"></div></div><div class=\"saas_menu_content\" style=\"width: 100%;\"><div class=\"saas_menu_inner max-width-medium\"><p class=\"saas_menu_para text-size-medium\">Starting from scratch? No problem. We'll build you a site that looks great, works smoothly, and helps you sell more.</p></div></div></div><div class=\"saas_covered_gradient\" style=\"width: 61.944%; will-change: width, height; height: 1.5px;\"></div></a><a data-w-tab=\"Tab 2\" class=\"saas_covered_link w-inline-block w-tab-link\" tabindex=\"-1\" id=\"w-tabs-0-data-w-tab-1\" href=\"#w-tabs-0-data-w-pane-1\" role=\"tab\" aria-controls=\"w-tabs-0-data-w-pane-1\" aria-selected=\"false\"><div class=\"saas_covered_inner\"><div class=\"saas_covered_toggle\"><h3 class=\"saas_covered_subheading heading-style-h5\">SaaS Website Revamps</h3><div class=\"saas_covered_icon icon-embed-xsmall\" style=\"transform: translate3d(0px, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba3d433c0db2dfa8f076c_saas-menu-icon.svg\" loading=\"lazy\" alt=\"\"></div></div><div class=\"saas_menu_content\" style=\"width: 100%; height: 0px;\"><div class=\"saas_menu_inner max-width-medium\"><p class=\"saas_menu_para text-size-medium\">Already have a site but it's not doing the job? We'll freshen it up and make it work harder for your business.</p></div></div></div><div class=\"saas_covered_gradient\" style=\"width: 0%;\"></div></a></div><div class=\"saas_covered_tab-content w-tab-content\"><div data-w-tab=\"Tab 1\" class=\"saas_covered_tab-pane w-tab-pane w--tab-active\" id=\"w-tabs-0-data-w-pane-0\" role=\"tabpanel\" aria-labelledby=\"w-tabs-0-data-w-tab-0\"><div class=\"saas_covered_visual\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba06f22ec5623965fe6cf_covered-visual.avif\" loading=\"lazy\" sizes=\"(max-width: 1076px) 100vw, 1076px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba06f22ec5623965fe6cf_covered-visual-p-500.avif 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba06f22ec5623965fe6cf_covered-visual.avif 1076w\" alt=\"\" class=\"saas_covered_image\"></div></div><div data-w-tab=\"Tab 2\" class=\"saas_covered_tab-pane w-tab-pane\" id=\"w-tabs-0-data-w-pane-1\" role=\"tabpanel\" aria-labelledby=\"w-tabs-0-data-w-tab-1\"><div class=\"saas_covered_visual\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2.webp 1194w\" alt=\"\" class=\"saas_covered_image is-2\"></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba3d433c0db2dfa8f076c_saas-menu-icon.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba3d433c0db2dfa8f076c_saas-menu-icon.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ba06f22ec5623965fe6cf_covered-visual.avif",
+        "alt": "",
+        "class": "saas_covered_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c375f66e06cf66cb4b42c_covered-visual2.webp",
+        "alt": "",
+        "class": "saas_covered_image is-2"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_design",
+    "text": "What can a SaaS design agency do for your website?\nExplaining your software simply\n\nMaking complex features easy to understand at a glance\n\nShowing value fast\n\nConvincing visitors your SaaS is worth it before they click away\n\nStanding out from the crowd\n\nMaking your SaaS shine in a sea of similar tools\n\nProving it works\n\nShowing off results and happy customers to build trust\n\nMeeting tough compliance rules\n\nHandling things like GDPR, CCPA, and industry standards\n\nPushing visitors to convert\n\nCreating a smooth journey from \"just looking\" to \"signing up\"\n\n“ThunderClap played a key role in elevating our brand’s maturity and professionalism with the website revamp. They are a solid partner for any B2B company looking to scale their brand.”\n\nAnand Vatsya\nProduct Marketing",
+    "html": "<section class=\"section_saas_design\"><div class=\"section-styles w-embed\"><!--<style>\n.saas_design_item:hover .saas_design_bg {\n  opacity: 1;\n}\n</style>--></div><div class=\"padding-global padding-section-midlarge\"><div class=\"container-large\"><div data-opacity=\"\" class=\"saas_design_content\"><div class=\"saas_design_header\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><h2 class=\"saas_design_heading max-width-large\">What can a SaaS design agency <span class=\"saas_design_span text-color-roaring-green\">do for your website?</span></h2></div><div class=\"saas_design_grid\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680bc36ac7a12dba98432e0c_bg-decor-1.svg\" loading=\"lazy\" alt=\"\" class=\"saas_design_bg1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680bc3697698d2d89f6078d5_bg-decor-2.svg\" loading=\"lazy\" alt=\"\" class=\"saas_design_bg2\"><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105c106d425d903e5a2c2b_design-icon1.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Explaining your software simply</h3><p class=\"saas_design_para max-width-xsmall\">Making complex features easy to understand at a glance</p></div><div style=\"margin-right: -1px;  margin-bottom: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Showing value fast</h3><p class=\"saas_design_para max-width-xsmall\">Convincing visitors your SaaS is worth it before they click away</p></div><div style=\"margin-right: -1px;  margin-bottom: -1px; margin-left: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67526f2ea934250906_design-icon3.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Standing out from the crowd</h3><p class=\"saas_design_para max-width-xsmall\">Making your SaaS shine in a sea of similar tools</p></div><div style=\" margin-bottom: -1px; margin-left: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67030539fdc68b46d3_design-icon4.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Proving it works</h3><p class=\"saas_design_para max-width-xsmall\">Showing off results and happy customers to build trust</p></div><div style=\"margin-right: -1px;  margin-top: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d678c6fc7cddc7c4c36_design-icon5.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Meeting tough compliance rules</h3><p class=\"saas_design_para max-width-xsmall\">Handling things like GDPR, CCPA, and industry standards</p></div><div style=\"margin-right: -1px;  margin-top: -1px; margin-left: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div><div class=\"saas_design_item\"><div class=\"saas_design_inner\"><div class=\"saas_design_image margin-bottom margin-xlarge\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d6753d3e0d7f44c2092_design-icon6.svg\" loading=\"lazy\" alt=\"\"><div class=\"saas_icon_decor is-top\"></div><div class=\"saas_icon_decor is-bottom\"></div><div class=\"saas_icon_decor is-right\"></div><div class=\"saas_icon_decor is-left\"></div></div><h3 class=\"saas_design_subheading text-size-large margin-bottom margin-small\">Pushing visitors to convert</h3><p class=\"saas_design_para max-width-xsmall\">Creating a smooth journey from \"just looking\" to \"signing up\"</p></div><div style=\" margin-top: -1px; margin-left: -1px;\" class=\"saas_design_item_border\"></div><div class=\"saas_design_bg\"></div></div></div><div class=\"testimonial_banner\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"testimonial_banner_top\"><div class=\"testimonial_logo_wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c50ceb3a3a9a22b1a574a_storylane.svg\" loading=\"lazy\" alt=\"\" class=\"testimonial_logo_image\"></div><div class=\"testimonial_banner_rating\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68199a5d41dcc3432a43f698_testimonial-stars.svg\" loading=\"lazy\" alt=\"5 stars\" class=\"testimonial_banner_rating-image\"></div></div><div class=\"testimonial_qoute_wrap\"><p class=\"testimonial_qoute_para z-index-1\">“ThunderClap played a key role in <span class=\"testimonial_qoute_span text-color-roaring-green\">elevating our brand’s maturity</span> and professionalism with the website revamp. They are a <span class=\"testimonial_qoute_span text-color-roaring-green\">solid partner for any B2B company</span> looking to scale their brand.”</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68199e29578d2027cdd2e850_qoute-decor.svg\" loading=\"lazy\" alt=\"quotation mark\" class=\"testimonial_qoute_decor\"></div><div class=\"testimonial_client_wrap\"><div class=\"testimonial_client_image\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67c96d9e698be8ba4b901422_anand-vatsy.webp\" loading=\"lazy\" alt=\"\"></div><div class=\"testimonial_client_details\"><div class=\"testimonial_client_name\">Anand Vatsya</div><div class=\"testimonial_client_designation\">Product Marketing</div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680bc36ac7a12dba98432e0c_bg-decor-1.svg",
+        "alt": "",
+        "class": "saas_design_bg1"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680bc3697698d2d89f6078d5_bg-decor-2.svg",
+        "alt": "",
+        "class": "saas_design_bg2"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105c106d425d903e5a2c2b_design-icon1.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67526f2ea934250906_design-icon3.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67030539fdc68b46d3_design-icon4.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d678c6fc7cddc7c4c36_design-icon5.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d6753d3e0d7f44c2092_design-icon6.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c50ceb3a3a9a22b1a574a_storylane.svg",
+        "alt": "",
+        "class": "testimonial_logo_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68199a5d41dcc3432a43f698_testimonial-stars.svg",
+        "alt": "5 stars",
+        "class": "testimonial_banner_rating-image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68199e29578d2027cdd2e850_qoute-decor.svg",
+        "alt": "quotation mark",
+        "class": "testimonial_qoute_decor"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67c96d9e698be8ba4b901422_anand-vatsy.webp",
+        "alt": "",
+        "class": ""
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_get",
+    "text": "We Get You – Your Needs, Our Priority!\nWe handle the heavy lifting, so you can focus on scaling your SaaS\n\nWe take care of your design, development, and optimization, crafting powerful, conversion-driven websites that let you concentrate on what you do best – building amazing software.",
+    "html": "<section class=\"section_saas_get\"><div class=\"section-styles w-embed\"><style>\n.saas_design_item:hover .saas_design_bg {\n  opacity: 1;\n}\n</style></div><div class=\"padding-global padding-section-midlarge\"><div class=\"container-large\"><div class=\"saas_get_content\"><div class=\"saas_get_left z-index-2\"><h2 class=\"saas_get_tag dark-green margin-bottom margin-custom1\">We Get You – Your Needs, Our Priority!</h2><h2 class=\"saas_get_heading margin-bottom margin-large max-width-large\">We handle the heavy lifting, so you can <span class=\"saas_get_span text-color-roaring-green\">focus on scaling your SaaS</span></h2><p class=\"saas_get_para max-width-small\">We take care of your design, development, and optimization, crafting powerful, conversion-driven websites that let you concentrate on what you do best – building amazing software.</p></div><div class=\"saas_get_grad\"></div><div class=\"saas_get_visual\"><div class=\"saas_get_inner\"><div class=\"saas_get_wheel\"><div class=\"wheel_wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main.webp\" loading=\"lazy\" sizes=\"(max-width: 1529px) 100vw, 1529px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main-p-500.png 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main-p-800.png 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main-p-1080.png 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main.webp 1529w\" alt=\"\" class=\"saas_get_image\"><div class=\"wheel1\"></div><div class=\"wheel2\"></div><div class=\"wheel3\"><div class=\"wheel-image-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"wheel-image-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"wheel4\"><div class=\"wheel-image-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67526f2ea934250906_design-icon3.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"wheel-image-4\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d6753d3e0d7f44c2092_design-icon6.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"wheel5\"><div class=\"wheel-image-6\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105479e5a8ff2c90d6b5af_get-icon3.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"wheel-image-5\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105479e5a8ff2c90d6b5af_get-icon3.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680f86371a3095ef3ea8eaae_get-main.webp",
+        "alt": "",
+        "class": "saas_get_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d673aee92499197e2cc_design-icon2.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d67526f2ea934250906_design-icon3.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105d6753d3e0d7f44c2092_design-icon6.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105479e5a8ff2c90d6b5af_get-icon3.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68105479e5a8ff2c90d6b5af_get-icon3.svg",
+        "alt": "",
+        "class": "image-auto"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_services",
+    "text": "Our Services\n\nAt the heart of every successful SaaS is a website that looks great and works hard to convert right-fit visitors into customers. That's where we come in. We're not just designers - we're SaaS growth partners.\n\nWebsite Design & Development\nMobile-First Design\nMaintenance & Support\nSEO & Performance Boost\nWebsite Design & Development\n\nWe start with smart plans and turn them into websites that wow.\n\nStunning, on-brand designs that make your SaaS stand out\n\nUser-friendly interfaces that showcase your software's value\n\nOptimized user flows to boost trial sign-ups and conversions\n\nFast, efficient code that keeps your site running smoothly",
+    "html": "<section class=\"section_saas_services\"><div class=\"section-styles w-embed\"><style>\n.saas_service_menu {\nscrollbar-width: none; /* Firefox */\n}\n</style></div><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b164b593f475e4b6babbc_hero-background-grid.svg\" loading=\"lazy\" alt=\"square grid\" class=\"saas_service_bg\"><div class=\"padding-global padding-section-midlarge z-index-1\"><div class=\"container-large\"><div data-opacity=\"\" class=\"saas_service_content\"><div class=\"saas_service_header\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><h2 class=\"saas_service_heading heading-style-h2 max-width-large\">Our Services</h2><p class=\"saas_service_para text-size-regular max-width-large\">At the heart of every successful SaaS is a website that looks great and works hard to convert right-fit visitors into customers. That's where we come in. We're not just designers - we're SaaS growth partners.</p></div><div class=\"saas_service_main\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div data-current=\"Tab 1\" data-easing=\"ease\" data-duration-in=\"300\" data-duration-out=\"100\" class=\"saas_service_tabs w-tabs\"><div r-automatic-tabs=\"10\" class=\"saas_service_menu margin-bottom margin-custom1 w-tab-menu\" role=\"tablist\"><a data-w-tab=\"Tab 1\" class=\"saas_service_link w-inline-block w-tab-link w--current\" id=\"w-tabs-1-data-w-tab-0\" href=\"#w-tabs-1-data-w-pane-0\" role=\"tab\" aria-controls=\"w-tabs-1-data-w-pane-0\" aria-selected=\"true\"><div>Website Design &amp; Development</div><div class=\"saas_service_gradient\" style=\"width: 26.144%; will-change: width, height; height: 1.5px;\"></div><div class=\"saas_service_indicator\"></div></a><a data-w-tab=\"Tab 2\" class=\"saas_service_link w-inline-block w-tab-link\" tabindex=\"-1\" id=\"w-tabs-1-data-w-tab-1\" href=\"#w-tabs-1-data-w-pane-1\" role=\"tab\" aria-controls=\"w-tabs-1-data-w-pane-1\" aria-selected=\"false\"><div>Mobile-First Design</div><div class=\"saas_service_gradient\" style=\"width: 0%;\"></div><div class=\"saas_service_indicator\"></div></a><a data-w-tab=\"Tab 3\" class=\"saas_service_link w-inline-block w-tab-link\" tabindex=\"-1\" id=\"w-tabs-1-data-w-tab-2\" href=\"#w-tabs-1-data-w-pane-2\" role=\"tab\" aria-controls=\"w-tabs-1-data-w-pane-2\" aria-selected=\"false\"><div>Maintenance &amp; Support</div><div class=\"saas_service_gradient\" style=\"width: 0%;\"></div><div class=\"saas_service_indicator\"></div></a><a data-w-tab=\"Tab 4\" class=\"saas_service_link w-inline-block w-tab-link\" tabindex=\"-1\" id=\"w-tabs-1-data-w-tab-3\" href=\"#w-tabs-1-data-w-pane-3\" role=\"tab\" aria-controls=\"w-tabs-1-data-w-pane-3\" aria-selected=\"false\"><div>SEO &amp; Performance Boost</div><div class=\"saas_service_gradient\" style=\"width: 0%;\"></div><div class=\"saas_service_indicator\"></div></a></div><div class=\"saas_service_tab-content w-tab-content\"><div data-w-tab=\"Tab 1\" class=\"saas_service_inner w-tab-pane w--tab-active\" id=\"w-tabs-1-data-w-pane-0\" role=\"tabpanel\" aria-labelledby=\"w-tabs-1-data-w-tab-0\"><div class=\"saas_service_item\"><div class=\"saas_service_details\"><div class=\"saas_service_item-header\"><h3 class=\"saas_service_item-heading heading-style-h5\">Website Design &amp; Development</h3><p class=\"saas_service_item-para\">We start with smart plans and turn them into websites that wow.</p></div><div class=\"saas_service_info\"><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Stunning, on-brand designs that make your SaaS stand out</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">User-friendly interfaces that showcase your software's value</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Optimized user flows to boost trial sign-ups and conversions</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Fast, efficient code that keeps your site running smoothly</p></div></div></div><div id=\"w-node-_494801bd-2bfa-5443-773c-61627f0b5266-b9c7c53d\" class=\"saas_service_visual\"><div class=\"saas_service_visual_inner\"><img sizes=\"(max-width: 1296px) 100vw, 1296px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design.webp 1296w\" alt=\"\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design.webp\" loading=\"eager\" class=\"saas_service_image\"></div></div></div></div><div data-w-tab=\"Tab 2\" class=\"saas_service_inner w-tab-pane\" id=\"w-tabs-1-data-w-pane-1\" role=\"tabpanel\" aria-labelledby=\"w-tabs-1-data-w-tab-1\"><div class=\"saas_service_item\"><div class=\"saas_service_details\"><div class=\"saas_service_item-header\"><h3 class=\"saas_service_item-heading heading-style-h5\">Mobile-First Design</h3><p class=\"saas_service_item-para\">Your site will look great on phones, tablets, and computers.</p></div><div class=\"saas_service_info\"><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Sleek, responsive designs that adapt seamlessly from phones to desktops</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Lightning-fast load times, even on slower mobile connections</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Simplified navigation that puts your key features front and center</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Touch-friendly interfaces for smooth mobile interactions</p></div></div></div><div class=\"saas_service_visual\"><div class=\"saas_service_visual_inner\"><img sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first.webp 1312w\" alt=\"\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first.webp\" loading=\"eager\" class=\"saas_service_image\"></div></div></div></div><div data-w-tab=\"Tab 3\" class=\"saas_service_inner w-tab-pane\" id=\"w-tabs-1-data-w-pane-2\" role=\"tabpanel\" aria-labelledby=\"w-tabs-1-data-w-tab-2\"><div class=\"saas_service_item\"><div class=\"saas_service_details\"><div class=\"saas_service_item-header\"><h3 class=\"saas_service_item-heading heading-style-h5\">Maintenance &amp; Support</h3><p class=\"saas_service_item-para\">We don't just build and run. We stick around to help.</p></div><div class=\"saas_service_info\"><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Proactive monitoring to catch and fix issues before they impact your users</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Quick response times for any urgent problems</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Ongoing optimization based on user data and feedback</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Scalable solutions that grow with your SaaS business</p></div></div></div><div class=\"saas_service_visual\"><div class=\"saas_service_visual_inner\"><img sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support.webp 1288w\" alt=\"\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support.webp\" loading=\"eager\" class=\"saas_service_image\"></div></div></div></div><div data-w-tab=\"Tab 4\" class=\"saas_service_inner w-tab-pane\" id=\"w-tabs-1-data-w-pane-3\" role=\"tabpanel\" aria-labelledby=\"w-tabs-1-data-w-tab-3\"><div class=\"saas_service_item\"><div class=\"saas_service_details\"><div class=\"saas_service_item-header\"><h3 class=\"saas_service_item-heading heading-style-h5\">SEO &amp; Performance Boost</h3><p class=\"saas_service_item-para\">We make sure people can find and use your site easily.</p></div><div class=\"saas_service_info\"><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">SaaS-focused keyword research and optimization</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Technical SEO to improve your site's search engine visibility</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Page speed optimization for better user experience and search rankings</p></div><div class=\"saas_service_info-item\"><img loading=\"lazy\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg\" alt=\"\" class=\"saas_service_icon\"><p class=\"saas_service_info-para\">Regular performance audits and improvements</p></div></div></div><div class=\"saas_service_visual\"><div class=\"saas_service_visual_inner\"><img sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo.webp 1344w\" alt=\"\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo.webp\" loading=\"eager\" class=\"saas_service_image\"></div></div></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680b164b593f475e4b6babbc_hero-background-grid.svg",
+        "alt": "square grid",
+        "class": "saas_service_bg"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c56c10308a2cae9890a42_design.webp",
+        "alt": "",
+        "class": "saas_service_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c54e979144c52ccccfd27_mobile-first.webp",
+        "alt": "",
+        "class": "saas_service_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c557a7b2aa3456f65e0b4_support.webp",
+        "alt": "",
+        "class": "saas_service_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680ed60b5378b7b440e70623_626620032e0047a41a7b95684091a5e3_check-circle-1.svg",
+        "alt": "",
+        "class": "saas_service_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c5666d1f58bcc9e4c41f2_seo.webp",
+        "alt": "",
+        "class": "saas_service_image"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_partner",
+    "text": "Offload your website stress to a trusted Design Partner\nBOOK A STRATEGY CALL",
+    "html": "<section class=\"section_partner\"><div class=\"padding-global padding-section-small\"><div class=\"container-large\"><div class=\"partners_main\"><div class=\"partner-decor-1\"><div class=\"partners_decor1_inner\"><div class=\"partners_decor1_inner is-right\"></div></div></div><div class=\"partner-decor-2\"><div class=\"partners_decor2_inner\"><div class=\"partners_decor2_inner is-1\"><div class=\"partners_decor2_inner is-2\"></div></div></div></div><div class=\"partner_component z-index-1\"><div class=\"partner_header\"><h2 class=\"partner_heading heading-style-h4\">Offload your website stress to a trusted Design Partner</h2><div class=\"button-group is-center\"><div class=\"btn-wrapper is-secondary\"><div css-pointer-events=\"none\" class=\"btn-bg-wrap\" style=\"will-change: transform; transform: translate3d(0%, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"><div class=\"btn-circle-wrap\"><div class=\"btn-bg-circle is-secondary\" style=\"transform: translate3d(0px, 0px, 0px) scale3d(0, 0, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"></div></div></div><a href=\"/contact-us\" class=\"cta w-inline-block is-secondary\"><div class=\"cta_content-wrap\"><div class=\"cta_text is-secondary\">Book a Strategy Call</div></div></a></div></div></div><div class=\"partner_visual_wrap\"><div class=\"bod-header_team-wrap is-partner\"><div class=\"bod-header_team-ring is-0\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6755711c7e43f830d1fad09c_webflow.svg\" loading=\"lazy\" alt=\"\"></div><div class=\"bod-header_team-ring-1\"><div class=\"bod-header_team-ring-img-1 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp 1161w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-1 is-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp 1170w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-1 is-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp 540w\" alt=\"\" class=\"image-auto\"></div></div><div class=\"bod-header_team-ring-2\"><div class=\"bod-header_team-ring-img-2 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp 1166w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-2 is-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64d23c6b347882bc88_image-5.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-2 is-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6750554235e4ea7f13aef89c_image-2.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"bod-header_team-ring-3\"><div class=\"bod-header_team-ring-img-3 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64000adc9632238cab_image-1.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-3 is-4\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp 1161w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-3 is-5\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810575c22f5af5704c28a0e_bheru.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6755711c7e43f830d1fad09c_webflow.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64d23c6b347882bc88_image-5.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6750554235e4ea7f13aef89c_image-2.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64000adc9632238cab_image-1.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810575c22f5af5704c28a0e_bheru.webp",
+        "alt": "",
+        "class": "image-auto"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_action",
+    "text": "See Us in Action\nUnderstanding Your Goals\n\nWe begin by diving deep into your market and objectives, setting the foundation for success.\n\nStrategy and Messaging\n\nWe craft a narrative that sets you apart, with focused messaging that speaks directly to your ideal customer.\n\nBranding\n\nOur team creates designs that tell your brand's personality, and leave a lasting impression on your audience.\n\nConversion Copywriting\n\nWe develop irresistible copy that captures attention, sparks desire, and compels action.\n\nSaaS Web Design\n\nWe design user-centric experiences with intuitive flows that guide users effortlessly through your website.\n\nFull Stack Webflow Development\n\nWe build high-performance websites optimized for scale, accessibility, and search engine visibility.\n\nCRO and Ongoing Support\n\nWe uncover hidden conversion opportunities and provide continuous support to keep your site running smoothly.",
+    "html": "<section class=\"section_saas_action\"><div class=\"section-styles w-embed\"><style>\n.saas_action_item-para.is-cro {\n  max-width: 29ch;\n}\n\n@media (max-width: 1280px) {\n  .saas_action_item-para.is-cro {\n    max-width: 21ch;\n  }\n}\n</style></div><div class=\"padding-global padding-section-midlarge\"><div class=\"container-large\"><div class=\"saas_action_content\"><div class=\"saas_action_header\"><h2 class=\"saas_action_heading max-width-large\">See Us in Action</h2></div><div class=\"saas_action_main\"><div data-card=\"\" id=\"w-node-_480900fc-dca0-807e-621e-2107213526d4-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">Understanding Your Goals</h3><p class=\"saas_action_item-para\">We begin by diving deep into your market and objectives, setting the foundation for success.</p></div><div class=\"saas_action_visual is-right\"><div class=\"saas_action_inner is-goals\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc84b0d355fe332095_goals-2.svg\" loading=\"eager\" data-slide-right=\"\" alt=\"\" class=\"saas_action_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(50%, 0%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc057ed5f75982786e_goals-1.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_action_goal-1\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div></div></div><div data-card=\"\" id=\"w-node-_68455768-8884-4546-68b0-0d5da38944c9-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">Strategy and Messaging</h3><p class=\"saas_action_item-para\">We craft a narrative that sets you apart, with focused messaging that speaks directly to your ideal customer.</p></div><div class=\"saas_action_visual is-right\"><div class=\"saas_action_inner is-strategy\"><div class=\"saas_strategy_icon-wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc194fa8e703048049_strategy-1.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_strategy_icon\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc26babb163c1f477e_strategy-2.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_strategy_icon\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebcf03abf5dd0a23dd5_strategy-3.svg\" loading=\"eager\" data-slide-right=\"\" alt=\"\" class=\"saas_action_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(50%, 0%);\"></div></div></div><div data-card=\"\" id=\"w-node-bede1be4-2c00-4b4c-4229-470717dd27a3-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">Branding</h3><p class=\"saas_action_item-para\">Our team creates designs that tell your brand's personality, and leave a lasting impression on your audience.</p></div><div class=\"saas_action_visual is-left\"><div class=\"saas_action_inner is-branding\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebcfe7259456890d3fb_branding-1.svg\" loading=\"eager\" data-slide-left=\"\" alt=\"\" class=\"saas_action_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(-50%, 0%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc27481fbda1dd3ba4_branding-2.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_action_branding1\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc2b1bc2c1e99218ce_branding-3.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_action_branding2\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div></div></div><div data-card=\"\" id=\"w-node-_2cbce4eb-8d0c-81fb-21a5-e591dbb7a63e-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">Conversion Copywriting</h3><p class=\"saas_action_item-para\">We develop irresistible copy that captures attention, sparks desire, and compels action.</p></div><div class=\"saas_action_visual is-left\"><div class=\"saas_action_inner is-copywriting\"><div data-slide-left=\"\" class=\"saas_action_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(-50%, 0%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc04f7e5eb67f627d1_copywriting-2.svg\" loading=\"lazy\" alt=\"\" class=\"saas_action_copywriting1\" style=\"translate: none; rotate: none; scale: none; transform: translate(-80%, -120%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebceee490efc5c7c94f_copywriting-1.svg\" loading=\"eager\" alt=\"\"></div></div></div></div><div data-card=\"\" id=\"w-node-e0c64cd3-b63a-ca60-8693-2395f5e01147-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">SaaS Web Design</h3><p class=\"saas_action_item-para max-width-large\">We design user-centric experiences with intuitive flows that guide users effortlessly through your website.</p></div><div class=\"saas_action_visual is-right\"><div class=\"saas_action_inner is-design\"><div class=\"saas_design_icon-wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc38e04c056b93c059_design-2.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_strategy_icon\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc87586b36faf023b4_design-3.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_strategy_icon\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div><div class=\"saas_action_image\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebd48460e8b171d3e3e_design-1.svg\" loading=\"eager\" data-slide-right=\"\" alt=\"\" class=\"saas_action_image is-design\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(50%, 0%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680eff99257aa316f1a18f7e_design-2.avif\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_action_design2\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div></div></div></div><div data-card=\"\" id=\"w-node-_0e9a318e-ed3c-2406-8d43-86000bbca7e5-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header is-fullstack\"><h3 class=\"saas_action_item-heading text-size-large\">Full Stack Webflow Development</h3><p class=\"saas_action_item-para\">We build high-performance websites optimized for scale, accessibility, and search engine visibility.</p></div><div class=\"saas_action_visual is-right\"><div class=\"saas_action_inner is-fullstack\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc961921106f87e592_fullstack.svg\" loading=\"lazy\" data-slide-right=\"\" alt=\"\" class=\"saas_action_image\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(50%, 0%);\"></div></div></div><div id=\"w-node-_2339e7f1-562b-5763-fd2f-0f54e62af337-b9c7c53d\" class=\"saas_action_item\"><div class=\"saas_action_item-header\"><h3 class=\"saas_action_item-heading text-size-large\">CRO and Ongoing Support</h3><p class=\"saas_action_item-para is-cro\">We uncover hidden conversion opportunities and provide continuous support to keep your site running smoothly.</p></div><div class=\"saas_action_visual is-right is-cro\"><div class=\"saas_action_inner is-cro\"><div class=\"bod-header_team-wrap is-cro\"><div class=\"bod-header_team-ring is-0 show-tab\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6755711c7e43f830d1fad09c_webflow.svg\" loading=\"lazy\" alt=\"\"></div><div class=\"bod-header_team-ring-1\"><div class=\"bod-header_team-ring-img-1 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp 1161w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-1 is-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp 1170w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-1 is-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp 540w\" alt=\"\" class=\"image-auto\"></div></div><div class=\"bod-header_team-ring-2\"><div class=\"bod-header_team-ring-img-2 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp 1166w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-2 is-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64d23c6b347882bc88_image-5.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-2 is-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6750554235e4ea7f13aef89c_image-2.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"bod-header_team-ring-3\"><div class=\"bod-header_team-ring-img-3 is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64000adc9632238cab_image-1.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-3 is-4\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp 1161w\" alt=\"\" class=\"image-auto\"></div><div class=\"bod-header_team-ring-img-3 is-5\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810575c22f5af5704c28a0e_bheru.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div></div></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc84b0d355fe332095_goals-2.svg",
+        "alt": "",
+        "class": "saas_action_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc057ed5f75982786e_goals-1.svg",
+        "alt": "",
+        "class": "saas_action_goal-1"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc194fa8e703048049_strategy-1.svg",
+        "alt": "",
+        "class": "saas_strategy_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc26babb163c1f477e_strategy-2.svg",
+        "alt": "",
+        "class": "saas_strategy_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebcf03abf5dd0a23dd5_strategy-3.svg",
+        "alt": "",
+        "class": "saas_action_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebcfe7259456890d3fb_branding-1.svg",
+        "alt": "",
+        "class": "saas_action_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc27481fbda1dd3ba4_branding-2.svg",
+        "alt": "",
+        "class": "saas_action_branding1"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc2b1bc2c1e99218ce_branding-3.svg",
+        "alt": "",
+        "class": "saas_action_branding2"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc04f7e5eb67f627d1_copywriting-2.svg",
+        "alt": "",
+        "class": "saas_action_copywriting1"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebceee490efc5c7c94f_copywriting-1.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc38e04c056b93c059_design-2.svg",
+        "alt": "",
+        "class": "saas_strategy_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc87586b36faf023b4_design-3.svg",
+        "alt": "",
+        "class": "saas_strategy_icon"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebd48460e8b171d3e3e_design-1.svg",
+        "alt": "",
+        "class": "saas_action_image is-design"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680eff99257aa316f1a18f7e_design-2.avif",
+        "alt": "",
+        "class": "saas_action_design2"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68106ebc961921106f87e592_fullstack.svg",
+        "alt": "",
+        "class": "saas_action_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6755711c7e43f830d1fad09c_webflow.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ab692db16129201105f_image.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2a8ad954f85be9ad23b0_anisha.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67abc50faee16303bdd59302_Team%20Photo-1.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2b1d0ac313723e12982f_kiran.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64d23c6b347882bc88_image-5.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6750554235e4ea7f13aef89c_image-2.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67553d64000adc9632238cab_image-1.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/677d2ae07320017c57eab7bb_rachana.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810575c22f5af5704c28a0e_bheru.webp",
+        "alt": "",
+        "class": "image-auto"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas-testimonial",
+    "text": "GET THE BEST ROI\nLook what we’ve done for Storylane\nBefore\nAfter\n\"ThunderClap is a solid partner for any B2B company looking to scale their brand. Their ability to understand our needs, take feedback constructively, and execute flawlessly made the entire process smooth.\"\nAnand Vatsya\nProduct Marketing",
+    "html": "<section class=\"section_saas-testimonial\"><div class=\"padding-global padding-section-large\"><div class=\"container-large\"><div data-opacity=\"\" class=\"saas_testimonial_content\"><div class=\"saas_testimonial_header\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><h2 class=\"saas_testimonial_tag dark-green margin-bottom margin-custom1\">GET THE BEST ROI</h2><h3 class=\"saas_testimonial_heading heading-style-h2\">Look what we’ve done for <span class=\"saas_testimonial_span text-color-roaring-green\">Storylane</span></h3></div><div data-card=\"\" class=\"saas_testimonial_item\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div data-opacity=\"\" class=\"case_explore_item\"><div class=\"case_explore_item-left\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"case_explore_inner\"><div class=\"case_explore_item-tag\"><div>Before</div></div><div class=\"case_explore_image-wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp\" loading=\"lazy\" sizes=\"(max-width: 1588px) 100vw, 1588px\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp 1588w\" alt=\"\" class=\"case_explore_image is-saas\"></div></div><div class=\"case_explore_divider\"><div class=\"case_explore_icon icon-1x1-medium\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c40a77131e42d7bfada2b_explore-arrow.svg\" loading=\"lazy\" alt=\"\" class=\"case_explore_icon-img\"></div></div></div><div class=\"case_explore_item-left\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"case_explore_inner\"><div class=\"case_explore_item-tag\"><div>After</div></div><div class=\"case_explore_image-wrap\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website-p-1600.webp 1600w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website-p-2000.webp 2000w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website.webp 2495w\" alt=\"\" class=\"case_explore_image is-saas\"></div></div></div></div><div class=\"saas_testimonial_banner\"><div class=\"saas_testimonial_qoute text-size-large\">\"ThunderClap is a <span class=\"saas_testimonial_span text-color-roaring-green\">solid partner for any B2B company</span> looking to scale their brand. Their ability to understand our needs, take feedback constructively, and execute flawlessly made the entire process smooth.\"</div><div class=\"saas_testimonial_client\"><div class=\"saas_testimonial_person\"><div class=\"slider-testimonial_person-img\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67c96d9e698be8ba4b901422_anand-vatsy.webp\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"saas_testimonial_designation\"><div class=\"text-height-1-25\">Anand Vatsya</div><div class=\"text-color-grey-2\">Product Marketing</div></div></div><div class=\"saas_testimonial_divder\"></div><div class=\"client-info\"><div class=\"saas_testimonial_logo\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c50ceb3a3a9a22b1a574a_storylane.svg\" loading=\"lazy\" alt=\"\"></div><div class=\"slider-header_stars\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c4fdd0a447f02c898451a_stars.svg\" loading=\"lazy\" alt=\"\"></div></div></div><div class=\"partner-decor-1\"><div class=\"testimonial_decor1_inner\"><div class=\"partners_decor1_inner is-right\"></div></div></div><div class=\"partner-decor-2\"><div class=\"partners_decor2_inner\"><div class=\"partners_decor2_inner is-1\"><div class=\"partners_decor2_inner is-2\"></div></div></div></div></div><div class=\"saas_testimonial_top hide\"><div class=\"saas_testimonial_visual\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img.webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img-p-1600.webp 1600w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img.webp 1637w\" alt=\"\" class=\"saas_testimonial_before-img\"><div class=\"saas_testimonial_after\"><img class=\"saas_testimonial_after-img\" src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img.webp\" alt=\"\" sizes=\"100vw\" loading=\"lazy\" data-slide-right=\"\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img-p-800.webp 800w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img-p-1080.webp 1080w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img.webp 1540w\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: translate(50%, 0%);\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49598e35f97c746dc27b_after.svg\" loading=\"lazy\" data-pop-up=\"\" alt=\"\" class=\"saas_testimonial_decor1\" style=\"translate: none; rotate: none; scale: none; opacity: 0; transform: scale(0, 0);\"></div></div></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68223653dd86c43fd3b587f0_storylane-before.webp",
+        "alt": "",
+        "class": "case_explore_image is-saas"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c40a77131e42d7bfada2b_explore-arrow.svg",
+        "alt": "",
+        "class": "case_explore_icon-img"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67b6b00b16844089f34d7ea6_storylane-website.webp",
+        "alt": "",
+        "class": "case_explore_image is-saas"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/67c96d9e698be8ba4b901422_anand-vatsy.webp",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c50ceb3a3a9a22b1a574a_storylane.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c4fdd0a447f02c898451a_stars.svg",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c495aea005cf43f98d61d_before-img.webp",
+        "alt": "",
+        "class": "saas_testimonial_before-img"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49585d420051d6019958_after-img.webp",
+        "alt": "",
+        "class": "saas_testimonial_after-img"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/681c49598e35f97c746dc27b_after.svg",
+        "alt": "",
+        "class": "saas_testimonial_decor1"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_saas_benefits",
+    "text": "What You Get by Working With Us\n24/7 Support\n\nWe're here to help you around the clock. If you encounter any issues, our team is ready to help, regardless of the time.\n\nUpdated Stack\n\nWe use current technologies to build your site, ensuring your SaaS website is efficient, secure, and future-ready\n\nReliable Team\n\nYou can depend on us to deliver quality work. We're committed to meeting our deadlines and keeping our promises.\n\nDedicated Project Manager\n\nYou'll have a single point of contact managing your project, ensuring smooth communication.\n\nSenior Designers & Developers\n\nOur experienced team brings years of expertise to create a high-quality website that showcases your SaaS effectively.\n\nSupport Chat\n\nWe'll establish a direct communication channel for quick updates and feedback.",
+    "html": "<section class=\"section_saas_benefits\"><div class=\"padding-global padding-section-large is-benefits\"><div class=\"container-large\"><div data-opacity=\"\" class=\"saas_benefits_content\"><div class=\"saas_benefits_header\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><h2 class=\"saas_benefits_heading\"><span class=\"saas_benefits_span text-color-roaring-green\">What You Get</span> by Working With Us</h2></div><div class=\"saas_benefits_main\" style=\"translate: none; rotate: none; scale: none; transform: translate(0%, 20%); opacity: 0;\"><div class=\"saas_benefits_item\"><div style=\"\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">24/7 Support</h3><p class=\"saas_benefits_subpara\">We're here to help you around the clock. If you encounter any issues, our team is ready to help, regardless of the time.</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5a0fa38a997e9ed01_24-7.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"><div class=\"saas_benefits_divider is-bottom\"></div><div class=\"saas_benefits_divider\"></div></div><div class=\"saas_benefits_item\"><div style=\"margin-right: -1px;  margin-left: -1px;\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">Updated Stack</h3><p class=\"saas_benefits_subpara\">We use current technologies to build your site, ensuring your SaaS website is efficient, secure, and future-ready</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b54aeb199ce88cf173_updated-stack.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"></div><div class=\"saas_benefits_item\"><div style=\"\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">Reliable Team</h3><p class=\"saas_benefits_subpara\">You can depend on us to deliver quality work. We're committed to meeting our deadlines and keeping our promises.</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5e0dced081f6e749e_reliable%20team.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"></div><div class=\"saas_benefits_item\"><div style=\"\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">Dedicated Project Manager</h3><p class=\"saas_benefits_subpara\">You'll have a single point of contact managing your project, ensuring smooth communication.</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b57192c7f82c5e93b9_project%20manger.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"><div class=\"saas_benefits_divider is-bottom\"></div><div class=\"saas_benefits_divider\"></div></div><div class=\"saas_benefits_item\"><div style=\"margin-right: -1px;   margin-left: -1px;\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">Senior Designers &amp; Developers</h3><p class=\"saas_benefits_subpara\">Our experienced team brings years of expertise to create a high-quality website that showcases your SaaS effectively.</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5e2eaca6c7799171a_designer-developers.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"></div><div class=\"saas_benefits_item\"><div style=\"\" class=\"saas_benefits_item_border\"></div><h3 class=\"saas_benefits_subheading text-size-large\">Support Chat</h3><p class=\"saas_benefits_subpara\">We'll establish a direct communication channel for quick updates and feedback.</p><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5c8da819cb5ba9954_support%20chat.svg\" loading=\"lazy\" alt=\"\" class=\"saas_benefits_icon icon-1x1-medium\"></div></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5a0fa38a997e9ed01_24-7.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b54aeb199ce88cf173_updated-stack.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5e0dced081f6e749e_reliable%20team.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b57192c7f82c5e93b9_project%20manger.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5e2eaca6c7799171a_designer-developers.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6810d7b5c8da819cb5ba9954_support%20chat.svg",
+        "alt": "",
+        "class": "saas_benefits_icon icon-1x1-medium"
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  },
+  {
+    "class": "section_cta-v2",
+    "text": "Ready to turn your website into a sales engine?\nTALK TO US\nIt only takes 45 seconds to schedule your free consultation",
+    "html": "<section class=\"section_cta-v2\"><div class=\"padding-global\"><div class=\"container-large\"><div class=\"cta-v2_wrapper\"><div class=\"grid-square-abs\"><div class=\"grid-square-wrapper\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1d6ca890db8e8237a7251_Grid.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div></div><div class=\"cta-v2_title_wrapper\"><div class=\"cta-v2_bg_abs\"><div class=\"cta-v2_line_abs is-top\"><div class=\"cta-v2_line\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 800 3\" fill=\"none\" class=\"svg-auto\"><mask id=\"mask0_607_6403\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"800\" height=\"3\"><rect width=\"800\" height=\"3\" fill=\"url(#paint0_linear_607_6403)\"></rect></mask><g mask=\"url(#mask0_607_6403)\"><rect opacity=\"0.3\" width=\"800\" height=\"3\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask1_607_6403\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"1\" width=\"800\" height=\"1\"><rect y=\"1\" width=\"800\" height=\"1\" fill=\"url(#paint1_linear_607_6403)\"></rect></mask><g mask=\"url(#mask1_607_6403)\"><rect opacity=\"0.6\" y=\"1\" width=\"800\" height=\"1\" fill=\"#ABE5B1\"></rect></g><defs><linearGradient id=\"paint0_linear_607_6403\" x1=\"0\" y1=\"1.5\" x2=\"800\" y2=\"1.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint1_linear_607_6403\" x1=\"0\" y1=\"1.5\" x2=\"800\" y2=\"1.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient></defs></svg></div></div><div class=\"cta-v2_line_abs is-bottom\"><div class=\"cta-v2_line\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 800 3\" fill=\"none\" class=\"svg-auto\"><mask id=\"mask0_607_6403\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"800\" height=\"3\"><rect width=\"800\" height=\"3\" fill=\"url(#paint0_linear_607_6403)\"></rect></mask><g mask=\"url(#mask0_607_6403)\"><rect opacity=\"0.3\" width=\"800\" height=\"3\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask1_607_6403\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"1\" width=\"800\" height=\"1\"><rect y=\"1\" width=\"800\" height=\"1\" fill=\"url(#paint1_linear_607_6403)\"></rect></mask><g mask=\"url(#mask1_607_6403)\"><rect opacity=\"0.6\" y=\"1\" width=\"800\" height=\"1\" fill=\"#ABE5B1\"></rect></g><defs><linearGradient id=\"paint0_linear_607_6403\" x1=\"0\" y1=\"1.5\" x2=\"800\" y2=\"1.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint1_linear_607_6403\" x1=\"0\" y1=\"1.5\" x2=\"800\" y2=\"1.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient></defs></svg></div></div><div class=\"cta-v2_line_abs is-left\"><div class=\"cta-v2_line is-vertical\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 3 321\" fill=\"none\" preserveAspectRatio=\"none\" class=\"svg-auto is-fluid\"><g clip-path=\"url(#clip0_608_6410)\"><mask id=\"mask0_608_6410\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"1\" width=\"3\" height=\"320\"><rect x=\"3\" y=\"1\" width=\"320\" height=\"3\" transform=\"rotate(90 3 1)\" fill=\"url(#paint0_linear_608_6410)\"></rect></mask><g mask=\"url(#mask0_608_6410)\"><rect opacity=\"0.3\" x=\"3\" y=\"1\" width=\"320\" height=\"3\" transform=\"rotate(90 3 1)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask1_608_6410\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"1\" y=\"0\" width=\"1\" height=\"320\"><rect x=\"2\" width=\"320\" height=\"1\" transform=\"rotate(90 2 0)\" fill=\"url(#paint1_linear_608_6410)\"></rect></mask><g mask=\"url(#mask1_608_6410)\"><rect x=\"2\" width=\"320\" height=\"1\" transform=\"rotate(90 2 0)\" fill=\"#ABE5B1\"></rect></g></g><defs><linearGradient id=\"paint0_linear_608_6410\" x1=\"3\" y1=\"2.5\" x2=\"323\" y2=\"2.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint1_linear_608_6410\" x1=\"2\" y1=\"0.5\" x2=\"322\" y2=\"0.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><clipPath id=\"clip0_608_6410\"><rect width=\"3\" height=\"321\" fill=\"white\"></rect></clipPath></defs></svg></div></div><div class=\"cta-v2_line_abs is-right\"><div class=\"cta-v2_line is-vertical\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 3 321\" fill=\"none\" preserveAspectRatio=\"none\" class=\"svg-auto is-fluid\"><g clip-path=\"url(#clip0_608_6410)\"><mask id=\"mask0_608_6410\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"1\" width=\"3\" height=\"320\"><rect x=\"3\" y=\"1\" width=\"320\" height=\"3\" transform=\"rotate(90 3 1)\" fill=\"url(#paint0_linear_608_6410)\"></rect></mask><g mask=\"url(#mask0_608_6410)\"><rect opacity=\"0.3\" x=\"3\" y=\"1\" width=\"320\" height=\"3\" transform=\"rotate(90 3 1)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask1_608_6410\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"1\" y=\"0\" width=\"1\" height=\"320\"><rect x=\"2\" width=\"320\" height=\"1\" transform=\"rotate(90 2 0)\" fill=\"url(#paint1_linear_608_6410)\"></rect></mask><g mask=\"url(#mask1_608_6410)\"><rect x=\"2\" width=\"320\" height=\"1\" transform=\"rotate(90 2 0)\" fill=\"#ABE5B1\"></rect></g></g><defs><linearGradient id=\"paint0_linear_608_6410\" x1=\"3\" y1=\"2.5\" x2=\"323\" y2=\"2.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint1_linear_608_6410\" x1=\"2\" y1=\"0.5\" x2=\"322\" y2=\"0.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><clipPath id=\"clip0_608_6410\"><rect width=\"3\" height=\"321\" fill=\"white\"></rect></clipPath></defs></svg></div></div><div class=\"cta-v2_bg\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1dd59336715c68a0f1925_Background.svg\" loading=\"lazy\" alt=\"\" class=\"cta-v2_bg_image\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 800 322\" fill=\"none\" preserveAspectRatio=\"none\" class=\"svg-auto is-title-bg\"><rect width=\"640\" height=\"160\" transform=\"translate(80 80)\" fill=\"url(#paint0_radial_605_6267)\"></rect><mask id=\"mask0_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"79\" width=\"800\" height=\"3\"><rect y=\"79\" width=\"800\" height=\"3\" fill=\"url(#paint1_linear_605_6267)\"></rect></mask><g mask=\"url(#mask0_605_6267)\"><rect opacity=\"0.3\" y=\"79\" width=\"800\" height=\"3\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask1_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"80\" width=\"800\" height=\"1\"><rect y=\"80\" width=\"800\" height=\"1\" fill=\"url(#paint2_linear_605_6267)\"></rect></mask><g mask=\"url(#mask1_605_6267)\"><rect opacity=\"0.6\" y=\"80\" width=\"800\" height=\"1\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask2_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"78\" y=\"1\" width=\"4\" height=\"321\"><rect x=\"81.5\" y=\"1.5\" width=\"320\" height=\"3\" transform=\"rotate(90 81.5 1.5)\" fill=\"url(#paint3_linear_605_6267)\"></rect></mask><g mask=\"url(#mask2_605_6267)\"><rect opacity=\"0.3\" x=\"81.5\" y=\"1.5\" width=\"320\" height=\"3\" transform=\"rotate(90 81.5 1.5)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask3_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"79\" y=\"0\" width=\"2\" height=\"321\"><rect x=\"80.5\" y=\"0.5\" width=\"320\" height=\"1\" transform=\"rotate(90 80.5 0.5)\" fill=\"url(#paint4_linear_605_6267)\"></rect></mask><g mask=\"url(#mask3_605_6267)\"><rect x=\"80.5\" y=\"0.5\" width=\"320\" height=\"1\" transform=\"rotate(90 80.5 0.5)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask4_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"718\" y=\"1\" width=\"4\" height=\"321\"><rect x=\"721.5\" y=\"1.5\" width=\"320\" height=\"3\" transform=\"rotate(90 721.5 1.5)\" fill=\"url(#paint5_linear_605_6267)\"></rect></mask><g mask=\"url(#mask4_605_6267)\"><rect opacity=\"0.3\" x=\"721.5\" y=\"1.5\" width=\"320\" height=\"3\" transform=\"rotate(90 721.5 1.5)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask5_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"719\" y=\"0\" width=\"2\" height=\"321\"><rect x=\"720.5\" y=\"0.5\" width=\"320\" height=\"1\" transform=\"rotate(90 720.5 0.5)\" fill=\"url(#paint6_linear_605_6267)\"></rect></mask><g mask=\"url(#mask5_605_6267)\"><rect x=\"720.5\" y=\"0.5\" width=\"320\" height=\"1\" transform=\"rotate(90 720.5 0.5)\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask6_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"238\" width=\"800\" height=\"3\"><rect y=\"238\" width=\"800\" height=\"3\" fill=\"url(#paint7_linear_605_6267)\"></rect></mask><g mask=\"url(#mask6_605_6267)\"><rect opacity=\"0.3\" y=\"238\" width=\"800\" height=\"3\" fill=\"#ABE5B1\"></rect></g><mask id=\"mask7_605_6267\" style=\"mask-type:alpha\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"239\" width=\"800\" height=\"1\"><rect y=\"239\" width=\"800\" height=\"1\" fill=\"url(#paint8_linear_605_6267)\"></rect></mask><g mask=\"url(#mask7_605_6267)\"><rect opacity=\"0.6\" y=\"239\" width=\"800\" height=\"1\" fill=\"#ABE5B1\"></rect></g><rect x=\"76\" y=\"75.4297\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect><rect x=\"716\" y=\"75.4297\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect><rect x=\"76\" y=\"235.43\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect><rect x=\"716\" y=\"235.43\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect><defs><radialGradient id=\"paint0_radial_605_6267\" cx=\"0\" cy=\"0\" r=\"1\" gradientUnits=\"userSpaceOnUse\" gradientTransform=\"translate(320 80) scale(320 184)\"><stop stop-color=\"#ABE5B1\" stop-opacity=\"0\"></stop><stop offset=\"1\" stop-color=\"#ABE5B1\" stop-opacity=\"0.05\"></stop></radialGradient><linearGradient id=\"paint1_linear_605_6267\" x1=\"0\" y1=\"80.5\" x2=\"800\" y2=\"80.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint2_linear_605_6267\" x1=\"0\" y1=\"80.5\" x2=\"800\" y2=\"80.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint3_linear_605_6267\" x1=\"81.5\" y1=\"3\" x2=\"401.5\" y2=\"3\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint4_linear_605_6267\" x1=\"80.5\" y1=\"1\" x2=\"400.5\" y2=\"1\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint5_linear_605_6267\" x1=\"721.5\" y1=\"3\" x2=\"1041.5\" y2=\"3\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint6_linear_605_6267\" x1=\"720.5\" y1=\"1\" x2=\"1040.5\" y2=\"1\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint7_linear_605_6267\" x1=\"0\" y1=\"239.5\" x2=\"800\" y2=\"239.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient><linearGradient id=\"paint8_linear_605_6267\" x1=\"0\" y1=\"239.5\" x2=\"800\" y2=\"239.5\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop><stop offset=\"0.5\" stop-color=\"#FF4FAE\"></stop><stop offset=\"1\" stop-color=\"#FF4FAE\" stop-opacity=\"0\"></stop></linearGradient></defs></svg></div><div class=\"cta-v2_svg_ball is-tl\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 11 11\" fill=\"none\" class=\"svg-auto\"><rect x=\"1\" y=\"1.42969\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect></svg></div><div class=\"cta-v2_svg_ball is-tr\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 11 11\" fill=\"none\" class=\"svg-auto\"><rect x=\"1\" y=\"1.42969\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect></svg></div><div class=\"cta-v2_svg_ball is-br\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 11 11\" fill=\"none\" class=\"svg-auto\"><rect x=\"1\" y=\"1.42969\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect></svg></div><div class=\"cta-v2_svg_ball is-bl\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 11 11\" fill=\"none\" class=\"svg-auto\"><rect x=\"1\" y=\"1.42969\" width=\"9\" height=\"9\" rx=\"4.5\" fill=\"#78A17C\" stroke=\"#1A2930\"></rect></svg></div></div><h2 class=\"cta-v2_title\">Ready to turn your website into a sales engine?</h2></div><div class=\"btn-wrapper is-banner is-primary\"><div css-pointer-events=\"none\" class=\"btn-bg-wrap\" style=\"will-change: transform; transform: translate3d(0%, 0%, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"><div class=\"btn-circle-wrap\"><div class=\"btn-bg-circle\" style=\"transform: translate3d(0px, 0px, 0px) scale3d(0, 0, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg); transform-style: preserve-3d;\"></div></div></div><a href=\"/contact-us\" class=\"cta-v2_button is-not-capitalized w-inline-block\"><div>TALK TO US</div><div class=\"cta-v2_button_icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" viewBox=\"0 0 29 29\" fill=\"none\" class=\"svg-auto\"><path d=\"M12.9446 14.248L5.1668 14.248\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"square\" stroke-linejoin=\"round\"></path><path d=\"M14.4999 24.7483L24.9999 14.2483L14.4999 3.74829\" stroke=\"currentColor\" stroke-width=\"4.5\" stroke-linecap=\"square\" stroke-linejoin=\"round\"></path></svg></div></a></div><div class=\"cta_icon is-1\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a166afe7917286d933_rocket.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"cta_icon is-2\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a1ac4d6296a8bd314f_smily.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"cta_icon is-3\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a1228cbc8f67bc8d14_hand-shake.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"cta_icon is-4\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a14703b5ce65733fbd_prize.svg\" loading=\"lazy\" alt=\"\" class=\"image-auto\"></div><div class=\"pfp is-ayush\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68093869094a26b8f7ba089d_Ayush.webp\" loading=\"lazy\" alt=\"Ayush\"></div><div class=\"pfp is-harsh\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6945b15ce1c7617de0f9a37c_image%20(3).webp\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6945b15ce1c7617de0f9a37c_image%20(3)-p-500.webp 500w, https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6945b15ce1c7617de0f9a37c_image%20(3).webp 512w\" alt=\"\"></div><div class=\"cta_last_text\"><div class=\"cta_para text-size-medium\">It only takes 45 seconds to schedule your free consultation</div></div><div class=\"cta_30min\"><img src=\"https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68093ab533455e33130c97a4_30min.svg\" loading=\"lazy\" alt=\"\"></div></div></div></div></section>",
+    "images": [
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1d6ca890db8e8237a7251_Grid.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1dd59336715c68a0f1925_Background.svg",
+        "alt": "",
+        "class": "cta-v2_bg_image"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a166afe7917286d933_rocket.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a1ac4d6296a8bd314f_smily.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a1228cbc8f67bc8d14_hand-shake.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/66e1e0a14703b5ce65733fbd_prize.svg",
+        "alt": "",
+        "class": "image-auto"
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68093869094a26b8f7ba089d_Ayush.webp",
+        "alt": "Ayush",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6945b15ce1c7617de0f9a37c_image%20(3).webp",
+        "alt": "",
+        "class": ""
+      },
+      {
+        "src": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68093ab533455e33130c97a4_30min.svg",
+        "alt": "",
+        "class": ""
+      }
+    ],
+    "videos": [],
+    "backgrounds": []
+  }
+]

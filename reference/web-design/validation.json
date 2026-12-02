@@ -1,0 +1,15 @@
+{
+  "passed": [
+    "Desktop mega menu navigation",
+    "Mobile menu navigation",
+    "Timed website tabs",
+    "Keyboard service tabs",
+    "FAQ expansion",
+    "Visible video playback",
+    "Pause animations",
+    "Reduced motion",
+    "All images load",
+    "Mobile overflow",
+    "No browser errors or failed requests"
+  ]
+}

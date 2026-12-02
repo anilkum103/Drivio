@@ -1,0 +1,41 @@
+.about-story-flow {
+  padding: 24px max(var(--site-gutter, 32px), calc((100% - var(--site-content-width, 1320px)) / 2));
+  background: #e9ece5;
+  color: #1c2924;
+  scroll-margin-top: 90px;
+  overflow: clip;
+}
+.about-story-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 3.2vw, 60px);
+  padding: 48px 0;
+}
+.about-story-row + .about-story-row { border-top: 1px solid #c5cec3; }
+.about-story-copy { text-align: left; }
+#homepage-content main .about-story-kicker { margin: 0 0 24px; color: #50674f; font-size: var(--site-small, 14px); font-weight: 600; text-transform: uppercase; }
+#homepage-content main .about-story-copy h2 { margin: 0; color: #506f4e; font-size: clamp(36px, 4vw, 64px); font-weight: 600; line-height: 1.1; text-wrap: initial; }
+.about-story-art { position: relative; width: 100%; aspect-ratio: 1; }
+.about-story-art img {
+  object-fit: contain;
+  transform: translateY(var(--story-rise, 0px)) rotate(var(--story-turn, 0deg));
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-story-art img { transform: none; }
+}
+.about-story-description { align-self: center; padding-bottom: 32px; border-bottom: 1px solid #c5cec3; }
+#homepage-content main .about-story-description h3 { margin: 0 0 22px; color: #1c2924; font-size: clamp(23px, 2vw, 32px); line-height: 1.25; }
+#homepage-content main .about-story-description p { margin: 0; color: #4e5b52; font-size: var(--site-body, 16px); line-height: 1.8; }
+@media (min-width: 701px) and (max-width: 1000px) {
+  .about-story-row { gap: 24px; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) minmax(0, 1fr); }
+  #homepage-content main .about-story-copy h2 { font-size: 36px; }
+}
+@media (max-width: 700px) {
+  .about-story-flow { padding-block: 0; }
+  .about-story-row { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-block: 40px; }
+  #homepage-content main .about-story-kicker { margin-bottom: 16px; }
+  .about-story-art { width: min(100%, 360px); margin-inline: auto; }
+  .about-story-description { padding-bottom: 0; border-bottom: 0; }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "title": "SaaS & Technology",
+    "text": "Communicating complex features as must-have business solutions.",
+    "ratio": 1.195994277539342,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 87.60729613733905,
+        "src": "/assets/about/industries/industry-0-0.webp"
+      },
+      {
+        "class": "about_industry_st_img1",
+        "left": 46.00403708133971,
+        "top": 9.996423462088698,
+        "width": 13.998953349282298,
+        "height": 16.742668097281832,
+        "src": "/assets/about/industries/industry-0-1.svg"
+      },
+      {
+        "class": "about_industry_st_img2",
+        "left": 56.00328947368421,
+        "top": 65.25840486409156,
+        "width": 13.998953349282298,
+        "height": 16.742668097281832,
+        "src": "/assets/about/industries/industry-0-2.svg"
+      },
+      {
+        "class": "about_industry_st_img3",
+        "left": 60.002990430622006,
+        "top": 33.64180972818312,
+        "width": 39.99700956937799,
+        "height": 54.35890557939914,
+        "src": "/assets/about/industries/industry-0-3.svg"
+      }
+    ]
+  },
+  {
+    "title": "Financial Services",
+    "text": "Building credibility and simplifying complex offerings for skeptical prospects.",
+    "ratio": 1.195994277539342,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 100,
+        "src": "/assets/about/industries/industry-1-0.svg"
+      },
+      {
+        "class": "about_industry_fs_img2",
+        "left": 53.0016447368421,
+        "top": 20.998748211731044,
+        "width": 19.998504784688993,
+        "height": 9.24087982832618,
+        "src": "/assets/about/industries/industry-1-1.svg"
+      },
+      {
+        "class": "about_industry_fs_img1",
+        "left": 25,
+        "top": 74.5752861230329,
+        "width": 19.998504784688993,
+        "height": 10.425608011444922,
+        "src": "/assets/about/industries/industry-1-2.svg"
+      },
+      {
+        "class": "about_industry_fs_img3",
+        "left": 27.997906698564595,
+        "top": 21.99570815450644,
+        "width": 9.999252392344497,
+        "height": 11.959048640915594,
+        "src": "/assets/about/industries/industry-1-3.svg"
+      },
+      {
+        "class": "about_industry_fs_img4",
+        "left": 81.00328947368422,
+        "top": 61.54327610872675,
+        "width": 9.999252392344497,
+        "height": 11.959048640915594,
+        "src": "/assets/about/industries/industry-1-4.svg"
+      }
+    ]
+  },
+  {
+    "title": "Developer Tools",
+    "text": "Speaking to both technical users and the executives who approve purchases.",
+    "ratio": 1.195994277539342,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 89.32403433476395,
+        "src": "/assets/about/industries/industry-2-0.webp"
+      },
+      {
+        "class": "about_industry_dt_img1",
+        "left": 34.9992523923445,
+        "top": 29.99821173104435,
+        "width": 5.9995514354066986,
+        "height": 7.1754291845493565,
+        "src": "/assets/about/industries/industry-2-1.svg"
+      },
+      {
+        "class": "about_industry_dt_img2",
+        "left": 25,
+        "top": 64.07367668097281,
+        "width": 17.497757177033492,
+        "height": 20.927217453505005,
+        "src": "/assets/about/industries/industry-2-2.svg"
+      },
+      {
+        "class": "about_industry_dt_img3",
+        "left": 9.999252392344497,
+        "top": 49.07457081545064,
+        "width": 17.497757177033492,
+        "height": 20.927217453505005,
+        "src": "/assets/about/industries/industry-2-3.svg"
+      }
+    ]
+  },
+  {
+    "title": "Professional Services",
+    "text": "Differentiating expertise in crowded markets to attract premium clients.",
+    "ratio": 1.2851652574942352,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 100,
+        "src": "/assets/about/industries/industry-3-0.webp"
+      },
+      {
+        "class": "about_industry_ps_img1",
+        "left": 54.99775717703349,
+        "top": 27.152190622598,
+        "width": 9.999252392344497,
+        "height": 12.850691775557262,
+        "src": "/assets/about/industries/industry-3-1.webp"
+      },
+      {
+        "class": "about_industry_ps_img3",
+        "left": 39.99700956937799,
+        "top": 74.29861644888547,
+        "width": 19.998504784688993,
+        "height": 25.701383551114525,
+        "src": "/assets/about/industries/industry-3-2.webp"
+      },
+      {
+        "class": "about_industry_ps_img2",
+        "left": 34.9992523923445,
+        "top": 14.998078401229822,
+        "width": 7.999401913875598,
+        "height": 10.28055342044581,
+        "src": "/assets/about/industries/industry-3-3.webp"
+      }
+    ]
+  },
+  {
+    "title": "Venture Capitalists",
+    "text": "Positioning firms to attract elite founders and strategic limited partners.",
+    "ratio": 1.2851652574942352,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 86.7457724827056,
+        "src": "/assets/about/industries/industry-4-0.webp"
+      },
+      {
+        "class": "about_industry_vc_img1",
+        "left": 56.00328947368421,
+        "top": 29.996156802459645,
+        "width": 13.998953349282298,
+        "height": 6.864911606456572,
+        "src": "/assets/about/industries/industry-4-1.webp"
+      },
+      {
+        "class": "about_industry_vc_img3",
+        "left": 21.998355263157894,
+        "top": 41.996541122213685,
+        "width": 9.999252392344497,
+        "height": 6.917755572636433,
+        "src": "/assets/about/industries/industry-4-2.webp"
+      },
+      {
+        "class": "about_industry_vc_img2",
+        "left": 49.00194377990431,
+        "top": 66.87644119907763,
+        "width": 13.998953349282298,
+        "height": 7.124327440430438,
+        "src": "/assets/about/industries/industry-4-3.webp"
+      }
+    ]
+  },
+  {
+    "title": "IT Services & Consulting",
+    "text": "Translating technical capabilities into measurable business outcomes.",
+    "ratio": 1.2851652574942352,
+    "images": [
+      {
+        "class": "about_industry_card_image",
+        "left": 0,
+        "top": 0,
+        "width": 100,
+        "height": 90.19984627209838,
+        "src": "/assets/about/industries/industry-5-0.webp"
+      },
+      {
+        "class": "about_industry_it_block_2",
+        "left": 83.00313995215312,
+        "top": 19.999039200614913,
+        "width": 11.999102870813397,
+        "height": 15.420830130668717,
+        "src": "/assets/about/industries/industry-5-1.svg"
+      },
+      {
+        "class": "about_industry_it_block_1",
+        "left": 4.997757177033493,
+        "top": 60.89066102997695,
+        "width": 31.997607655502392,
+        "height": 34.11318216756341,
+        "src": "/assets/about/industries/industry-5-2.svg"
+      }
+    ]
+  }
+]

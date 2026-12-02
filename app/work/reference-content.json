@@ -1,0 +1,54 @@
+{
+  "hero": [
+    "/assets/work-reference/hero-0.webp",
+    "/assets/work-reference/hero-1.webp",
+    "/assets/work-reference/hero-2.webp",
+    "/assets/work-reference/hero-3.webp",
+    "/assets/work-reference/hero-4.svg",
+    "/assets/work-reference/hero-5.svg",
+    "/assets/work-reference/hero-6.svg",
+    "/assets/work-reference/hero-7.svg"
+  ],
+  "reviews": [
+    {
+      "name": "Factors",
+      "description": "AI-Powered B2B Demand Generation Platform",
+      "quote": "\"Drivio delivered our website revamp on extremely tight deadlines without compromising on quality. The team was always responsive, quick to act, and highly collaborative. The final output exceeded our expectations - modern, clean, and exactly what we envisioned.\"",
+      "author": "Tanvi",
+      "role": "Product Marketing Lead, Factors AI",
+      "logo": "/assets/work-reference/review-0-logo.svg",
+      "portrait": "/assets/work-reference/review-0-portrait.avif",
+      "image": "/assets/work-reference/review-0-image.avif"
+    },
+    {
+      "name": "Roommaster",
+      "description": "All-in-one hotel property management and booking software.",
+      "quote": "\"Drivio nailed our website revamp with strict constraints—kept our blue branding, preserved all SEO value, and protected the technical credibility hoteliers trust. Post-launch, traffic and lead quality are up significantly while clearly positioning us as the hotelier-built platform we are.\"",
+      "author": "Visha Kugan",
+      "role": "Marketing Director, Roommaster",
+      "logo": "/assets/work-reference/review-1-logo.svg",
+      "portrait": "/assets/work-reference/review-1-portrait.avif",
+      "image": "/assets/work-reference/review-1-image.avif"
+    },
+    {
+      "name": "Deductive",
+      "description": "AI SRE agents for self-healing software reliability.",
+      "quote": "\"As an early-stage company, we needed a brand and website that not only looked great but also helped communicate our product effectively. The feedback has been amazing—people keep telling us how polished and engaging the site and the brand looks. They truly understood what we needed to stand out in our GTM efforts.”",
+      "author": "Sameer Agarwal",
+      "role": "Co-Founder & CTO, Deductive.ai",
+      "logo": "/assets/work-reference/review-2-logo.svg",
+      "portrait": "/assets/work-reference/review-2-portrait.avif",
+      "image": "/assets/work-reference/review-2-image.avif"
+    },
+    {
+      "name": "amazon",
+      "description": "Amazon's suite of SaaS solutions to create online storefronts.",
+      "quote": "\"The team is thoughtful, responsive, and has exceptional design sensibility. Bringing our collective brand vision to life wasn’t easy, but the results speak for themselves - it looks amazing!\"",
+      "author": "Darryl Pinto",
+      "role": "Growth Marketing Manager at Amazon",
+      "logo": "/assets/work-reference/review-3-logo.svg",
+      "portrait": "/assets/work-reference/review-3-portrait.avif",
+      "image": "/assets/work-reference/review-3-image.webp"
+    }
+  ]
+}

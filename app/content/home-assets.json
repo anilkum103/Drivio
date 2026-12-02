@@ -1,0 +1,723 @@
+{
+  "g_marquee_section": [
+    {
+      "src": "/assets/home-reference/g_marquee_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-2.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-6.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-7.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-8.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-9.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-10.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-11.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-12.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-13.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-14.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-15.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-16.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-2.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-6.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-7.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-8.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-9.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-10.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-11.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-12.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-13.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-14.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-15.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-16.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg"
+    }
+  ],
+  "featured_testimonial_section": [
+    {
+      "src": "/assets/home-reference/featured_testimonial_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b135e6305a2bb05002b540_pinto.webp"
+    },
+    {
+      "src": "/assets/home-reference/featured_testimonial_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b13714c44aeb10d30118a1_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/featured_testimonial_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b135e6305a2bb05002b540_pinto.webp"
+    },
+    {
+      "src": "/assets/home-reference/featured_testimonial_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b13b3a44b1c263ed63b996_Amazon.svg"
+    }
+  ],
+  "home_error_section": [
+    {
+      "src": "/assets/home-reference/home_error_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c56842d67da1338ae17586_Asset%2010%201.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_error_section-1.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b218976fdb4575dcc91026_challenge2.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_error_section-2.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b218977525e8e20dcc8308_challenge1.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_error_section-3.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b21897c3b1f72b5a6bf2c8_challenge3.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_error_section-4.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b218976c0ea35f8396516c_challenge4.webp"
+    }
+  ],
+  "home_solution_section": [
+    {
+      "src": "/assets/home-reference/home_solution_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c56887fbb0aa6eaf4c144c_Picture%20%E2%86%92%20WEB%20%20QontoPos%20Cards%20HomepageOnly%20Pos%20Pro.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_solution_section-1.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c568870d1d3ace20f52120_Picture%20%E2%86%92%20WEB%20%20QontoPos%20Cards%20HomepageOnly%20Pos%20Pro-1.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_solution_section-2.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c56887920ef57e99b75fa2_Picture%20%E2%86%92%20WEB%20%20QontoPos%20Cards%20HomepageOnly%20Pos%20Pro-2.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_solution_section-3.webp",
+      "alt": "Illustration of a computer monitor displaying a revenue graph with $612,893.00, surrounded by icons for CMS, coding, settings, tools, loading bar, and web content.",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c5688709e2580bcb6f49f4_Picture%20%E2%86%92%20WEB%20%20QontoPos%20Cards%20HomepageOnly%20Pos%20Pro-3.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_solution_section-4.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b38219fb12baa7df1d17bd_solution-bg.webp"
+    }
+  ],
+  "home_work_section": [
+    {
+      "src": "/assets/home-reference/home_work_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69ca71db7dc736048f126f93_Factors%20Website%20Work%20Thumbnail%20(1).webp"
+    },
+    {
+      "src": "/assets/home-reference/home_work_section-1.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69ca720da682712609995ab7_Roommaster%20Work%20Video%20Thumbnail.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_work_section-2.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69ca72597d33876228810e26_Amazon%20Work%20Video%20Thumbnail.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_work_section-3.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69ca72da21b1812d99daf72f_Zamp%20Work%20Video%20Thumbnail.webp"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-2.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-6.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-7.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-8.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-9.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-10.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-11.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-12.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-13.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-14.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-15.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-16.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/684ae986d7bdada8c658f845_amazon.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6809262603a113720dd0e8d9_razorpay.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-2.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626783cad2ace96ed3e_storylane.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/692072021576d8f7e0408cab_factors%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aa480e79aff6811f4_Zamp.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-6.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a4e21a239bcfae7ee48275_room%20master.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-7.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926268e74d0a63dfaad39_z47.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-8.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae002206c60e071d7_veefin%20group.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-9.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aabe421faf6b6da8d_native%20msg.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-10.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ab92b9712a69389fa_101%20genai.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-11.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/680926267aceb54218c168da_Elevation.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-12.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508aaf51ef9283eb2039_fill.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-13.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508a8a38b2a496e36c9a_pilvo.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-14.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508ae94622d813145472_spotdraft.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-15.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69a6508c55696e2c280878ef_wizcommerce.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-16.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg"
+    }
+  ],
+  "g_cta_section": [
+    {
+      "src": "/assets/home-reference/g_cta_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6a32a6bbd385203899427454_cta%20img.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_cta_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6a32a6b9a46c4b73decfd5d5_grid%20cta.svg"
+    }
+  ],
+  "home_team_section": [
+    {
+      "src": "/assets/home-reference/home_team_section-0.webp",
+      "alt": "Picture of Ayush Barnwal Partner & Team Lead",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd6f0385cad11891b49_ayush.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-1.webp",
+      "alt": "Picture of Harsh kumar Partner & Head of Ops",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd63c24eb84feed97ac_Harsh.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-2.webp",
+      "alt": "Picture of Kiran Kulkarni Partner & Head of Growth",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd6ee3c84a01b13096f_kiran.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-3.webp",
+      "alt": "Picture of Anisha Panicker Art Director",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd68533d3f8906b2886_anisha.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-4.webp",
+      "alt": "Picture of Ankita Deb Senior Accounts Manager",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c68758a8678375184959fa_ankita.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-5.webp",
+      "alt": "Picture of Qamar Aziz Webflow Lead",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6a3ec662876701a623223a63_Qamar%20Potrait.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-4.webp",
+      "alt": "Picture of Ankita Deb Senior Accounts Manager",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c68758a8678375184959fa_ankita.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-5.webp",
+      "alt": "Picture of Qamar Aziz Webflow Lead",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/6a3ec662876701a623223a63_Qamar%20Potrait.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-1.webp",
+      "alt": "Picture of Harsh kumar Partner & Head of Ops",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd63c24eb84feed97ac_Harsh.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-0.webp",
+      "alt": "Picture of Ayush Barnwal Partner & Team Lead",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd6f0385cad11891b49_ayush.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-2.webp",
+      "alt": "Picture of Kiran Kulkarni Partner & Head of Growth",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd6ee3c84a01b13096f_kiran.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_team_section-3.webp",
+      "alt": "Picture of Anisha Panicker Art Director",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b29cd68533d3f8906b2886_anisha.webp"
+    }
+  ],
+  "home_agency_compare": [
+    {
+      "src": "/assets/home-reference/home_agency_compare-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3177db0f376b3a2004af5_thunderclap-logo.svg"
+    }
+  ],
+  "home_stats_section": [
+    {
+      "src": "/assets/home-reference/home_stats_section-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c4b30c80b6fef251a5db8a_anisha-cta.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_stats_section-1.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b35e8d633c3f88c96786bf_harsh2.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_stats_section-2.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b35e8d5007797ff729a3bc_kiran2.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_stats_section-3.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b35e8d2b3fe204a17971fa_ayush2.webp"
+    }
+  ],
+  "home_process_section": [
+    {
+      "src": "/assets/home-reference/home_process_section-0.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b36bafa421bf241f6268dd_kickoff.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b370dfbacc0295b0d7d84b_kickoff-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-2.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b36c75a87bfcbc075ecdd9_strategy.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b376f837e22fe6e3d6dfff_strategy-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b36c75f579d9904dda09db_design.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b37733536b671124e45953_design-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-6.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b36c75ddca32989c95b9d2_dev.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-7.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3776e5b9982614d21d09c_dev-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-8.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b36c759c7c76c082ec9092_launch.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_process_section-9.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b377c1130967490f736b1f_Launch-icon.svg"
+    }
+  ],
+  "home_testimonial_wrap": [
+    {
+      "src": "/assets/home-reference/g_marquee_section-4.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626f8e652d3501651cd_clearlyrated.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-1.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68092626003ceb6a7274f912_shopline.svg"
+    },
+    {
+      "src": "/assets/home-reference/g_marquee_section-16.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69207202764c0c14a07d9d3e_dropit%20white%20logo.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-3.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/68016634b87b7cf6ccdfbc2a_overpass.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-4.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b37e81504d724122d21fd0_storylane1.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3834841dd909cc8c5335f_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-6.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69ca29e258ebf8135bae21fe_Stephen.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-6.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69ca29e258ebf8135bae21fe_Stephen.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3834841dd909cc8c5335f_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-9.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69ca4ae28e95e5efbd68a75c_Marianne%20Metrimax.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-9.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69ca4ae28e95e5efbd68a75c_Marianne%20Metrimax.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3834841dd909cc8c5335f_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-12.avif",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c6a19222e057edc2ec65a2_Rachel.avif"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-12.avif",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c6a19222e057edc2ec65a2_Rachel.avif"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3834841dd909cc8c5335f_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-15.avif",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c6a192add0e7c6306ec1c6_Matt.avif"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-15.avif",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69c6a192add0e7c6306ec1c6_Matt.avif"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-5.svg",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3834841dd909cc8c5335f_qoute-icon.svg"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-18.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3845945647a69ea8f83ac_anand.webp"
+    },
+    {
+      "src": "/assets/home-reference/home_testimonial_wrap-18.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b3845945647a69ea8f83ac_anand.webp"
+    }
+  ],
+  "g_cta_section-final": [
+    {
+      "src": "/assets/home-reference/g_cta_section-final-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647a44d46bd489f738cd8d26/69b38b897506574e75e255b2_cta-visual.webp"
+    }
+  ],
+  "insights": [
+    {
+      "src": "/assets/home-reference/insights-0.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/6a23112603e5b76e988d44d3_Website%20Redesign%20Process.webp"
+    },
+    {
+      "src": "/assets/home-reference/insights-1.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69d556a821813ae883709b18_Brand%20Storytelling.webp"
+    },
+    {
+      "src": "/assets/home-reference/insights-2.webp",
+      "alt": "",
+      "source": "https://cdn.prod.website-files.com/647cfe1f8a1b4d7414a4458a/69c43567e507bf64b4ed08cc_Rebranding%20Agency.webp"
+    }
+  ]
+}

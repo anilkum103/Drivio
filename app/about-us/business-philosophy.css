@@ -1,0 +1,42 @@
+.business-philosophy { background: #f0f2eb; padding: var(--site-section-space) var(--site-gutter); scroll-margin-top: 90px; }
+.philosophy-inner { max-width: var(--site-content-width); margin-inline: auto; }
+.philosophy-heading { display: flex; align-items: end; justify-content: space-between; gap: 32px; margin-bottom: var(--site-heading-space); }
+.philosophy-heading h2 { margin: 12px 0 0; color: #1c2924; }
+.philosophy-heading h2 span { color: #6d8950; }
+.philosophy-heading > p { max-width: 360px; margin: 0; color: #536057; }
+.philosophy-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.philosophy-card { --card-accent: #527044; position: relative; display: flex; flex-direction: column; min-width: 0; padding: 26px 24px 20px; border: 1px solid #263d3610; border-radius: 24px; background: linear-gradient(155deg, #d8e8b6, #f5f7ed); color: #243729; overflow: hidden; }
+.philosophy-vision { --card-accent: #5674af; background: linear-gradient(155deg, #d1dff9, #f0f4fb); }
+.philosophy-values { --card-accent: #b56e50; background: linear-gradient(155deg, #f5d2b5, #fdf3e9); }
+.philosophy-goals { --card-accent: #488a7b; background: linear-gradient(155deg, #bfe2d8, #edf7f2); }
+.philosophy-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 28px; }
+.philosophy-label { border: 1px solid #ffffff90; border-radius: 100px; padding: 6px 12px; background: #ffffff85; font-size: var(--site-small); font-weight: 600; }
+.philosophy-number { color: var(--card-accent); font-size: var(--site-label); font-variant-numeric: tabular-nums; }
+#homepage-content main .philosophy-card h3 { margin: 0 0 14px; min-height: 2.7em; color: #24332d; text-wrap: initial; }
+#homepage-content main .philosophy-card > p { margin: 0; color: #45564d; }
+.philosophy-art { margin-top: auto; padding-top: 24px; color: var(--card-accent); }
+.philosophy-illustration { display: block; width: 100%; height: auto; transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
+.philosophy-note { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 16px; border-top: 1px solid #263d3620; font-size: var(--site-label); color: #45564d; }
+.philosophy-note > span:last-child { font-size: var(--site-h3); color: var(--card-accent); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .philosophy-card:hover .philosophy-illustration { transform: translateY(-6px) rotate(4deg); } }
+@media (max-width: 1100px) { .philosophy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .philosophy-art { max-width: 280px; width: 100%; margin-inline: auto; } }
+@media (max-width: 600px) { .philosophy-heading { display: block; } .philosophy-heading > p { margin-top: 20px; } .philosophy-grid { grid-template-columns: minmax(0, 1fr); } .philosophy-card { padding: 24px; } #homepage-content main .philosophy-card h3 { min-height: 0; } }
+
+.philosophy-scroll-progress { display: none; }
+.philosophy-grid:focus-visible { outline: 2px solid #6d8950; outline-offset: 5px; }
+.business-philosophy[data-scroll="true"] { padding: 0; }
+[data-scroll="true"] .philosophy-stage { position: sticky; top: 80px; height: calc(100svh - 80px); display: flex; align-items: center; overflow: clip; }
+[data-scroll="true"] .philosophy-inner { display: flex; align-items: center; gap: 48px; max-width: none; width: max-content; margin: 0; padding-inline: max(var(--site-gutter), calc((100vw - var(--site-content-width)) / 2)); will-change: transform; }
+[data-scroll="true"] .philosophy-heading { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; flex: 0 0 340px; gap: 28px; margin: 0; }
+[data-scroll="true"] .philosophy-heading h2 { max-width: 320px; }
+[data-scroll="true"] .philosophy-heading > p { margin: 0; }
+[data-scroll="true"] .philosophy-grid { display: flex; gap: 28px; }
+[data-scroll="true"] .philosophy-card { flex: 0 0 clamp(320px, 30vw, 420px); width: clamp(320px, 30vw, 420px); min-height: 520px; max-width: none; border: 2px solid transparent; transition: border-color .25s, box-shadow .25s; }
+[data-scroll="true"] .philosophy-card.is-active { border-color: var(--card-accent); box-shadow: 0 12px 24px #263d3610; }
+[data-scroll="true"] .philosophy-art { max-width: 250px; width: 100%; margin-inline: auto; }
+[data-scroll="true"] .philosophy-scroll-progress { position: absolute; display: block; height: 2px; bottom: 30px; left: var(--site-gutter); right: var(--site-gutter); background: #cdd6c6; }
+.philosophy-scroll-progress > span { display: block; width: 100%; height: 100%; background: #6d8950; transform: scaleX(var(--philosophy-progress, 0)); transform-origin: left; }
+@media (prefers-reduced-motion: no-preference) {
+  .business-philosophy:not([data-scroll]) .philosophy-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 20px; padding-bottom: 16px; }
+  .business-philosophy:not([data-scroll]) .philosophy-card { flex: 0 0 min(82vw, 360px); scroll-snap-align: start; }
+}

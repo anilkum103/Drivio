@@ -1,0 +1,27 @@
+.about-industries { padding: var(--site-section-space) var(--site-gutter); background: #e9ece5; color: #1c2924; scroll-margin-top: 90px; }
+.about-industries-inner { max-width: var(--site-content-width); margin-inline: auto; }
+#homepage-content main .about-industries h2 { margin: 0 auto 20px; text-align: center; }
+#homepage-content main .about-industries-intro { max-width: 620px; margin: 0 auto 40px; text-align: center; color: #526057; }
+.about-industries h2 span { color: #3d674b; }
+.about-industries-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.about-industry { min-width: 0; overflow: hidden; border: 1px solid #c5cec3; border-radius: 3px; background: #f5f7f2; }
+.about-industry-art { position: relative; aspect-ratio: 1.6; overflow: hidden; background: #0e1517; }
+.about-industry-layer { position: absolute; }
+.about-industry-layer img { object-fit: contain; }
+.about-industry-art-fade { position: absolute; inset: auto 0 0; height: 15%; background: linear-gradient(transparent, #0e1517); pointer-events: none; }
+.about-industry-description { padding: 28px 30px 32px; }
+.about-industry-label { display: flex; justify-content: space-between; margin-bottom: 16px; color: #3d674b; font-size: var(--site-small); font-weight: 600; }
+#homepage-content main .about-industry-description .about-industry-note { margin-top: 24px; padding-top: 16px; border-top: 1px solid #c5cec3; color: #3d674b; font-size: var(--site-label); }
+#homepage-content main .about-industry h3 { margin: 0 0 10px; color: #1c2924; }
+#homepage-content main .about-industry p { margin: 0; color: #526057; }
+.about-industry-chart { position: absolute; left: 12%; top: 15%; width: 73%; height: 70%; }
+@media (prefers-reduced-motion: no-preference) {
+  .about-industry.is-visible .is-detail { animation: industry-detail-in .8s both cubic-bezier(.22, 1, .36, 1); }
+  .about-industry.is-visible .about-industry-chart path { stroke-dasharray: 1; animation: industry-chart-draw 2s both ease; }
+  .about-industry-art .is-base { transition: transform .6s ease; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .about-industry:hover .is-base { transform: scale(1.025); } }
+@keyframes industry-detail-in { from { opacity: 0; transform: translateY(15px) scale(.9); } to { opacity: 1; transform: none; } }
+@keyframes industry-chart-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (max-width: 1000px) { .about-industries-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .about-industry-description { padding: 24px; } }
+@media (max-width: 600px) { .about-industries-grid { grid-template-columns: minmax(0, 1fr); } #homepage-content main .about-industries h2 { margin-bottom: 32px; } }
